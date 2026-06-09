@@ -6,9 +6,8 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# copy strategy script and historical data
+# copy strategy script
 COPY stra-sweep-tp-leverage-live.py .
-COPY data_BTCUSDT_4h.csv .
 
 # env vars are injected at runtime via --env-file, never baked in
 ENV PYTHONUNBUFFERED=1

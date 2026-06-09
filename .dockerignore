@@ -8,3 +8,4 @@ bybit_*.py
 verify_trades.py
 data_*USDT_1d.csv
 data_*USDT_1h.csv
+data_*USDT_4h.csv
