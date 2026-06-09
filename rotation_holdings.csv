@@ -1,0 +1,2347 @@
+date,coin,weight,reason
+2020-01-01,CASH,0.0,cash
+2020-01-02,CASH,0.0,cash
+2020-01-03,CASH,0.0,cash
+2020-01-04,CASH,0.0,cash
+2020-01-05,CASH,0.0,cash
+2020-01-06,CASH,0.0,cash
+2020-01-07,CASH,0.0,cash
+2020-01-08,CASH,0.0,cash
+2020-01-09,CASH,0.0,cash
+2020-01-10,CASH,0.0,cash
+2020-01-11,CASH,0.0,cash
+2020-01-12,CASH,0.0,cash
+2020-01-13,CASH,0.0,cash
+2020-01-14,CASH,0.0,cash
+2020-01-15,CASH,0.0,cash
+2020-01-16,CASH,0.0,cash
+2020-01-17,CASH,0.0,cash
+2020-01-18,CASH,0.0,cash
+2020-01-19,CASH,0.0,cash
+2020-01-20,CASH,0.0,cash
+2020-01-21,CASH,0.0,cash
+2020-01-22,CASH,0.0,cash
+2020-01-23,CASH,0.0,cash
+2020-01-24,CASH,0.0,cash
+2020-01-25,CASH,0.0,cash
+2020-01-26,CASH,0.0,cash
+2020-01-27,CASH,0.0,cash
+2020-01-28,CASH,0.0,cash
+2020-01-29,CASH,0.0,cash
+2020-01-30,CASH,0.0,cash
+2020-01-31,CASH,0.0,cash
+2020-02-01,CASH,0.0,cash
+2020-02-02,CASH,0.0,cash
+2020-02-03,CASH,0.0,cash
+2020-02-04,CASH,0.0,cash
+2020-02-05,CASH,0.0,cash
+2020-02-06,CASH,0.0,cash
+2020-02-07,CASH,0.0,cash
+2020-02-08,CASH,0.0,cash
+2020-02-09,CASH,0.0,cash
+2020-02-10,CASH,0.0,cash
+2020-02-11,CASH,0.0,cash
+2020-02-12,CASH,0.0,cash
+2020-02-13,CASH,0.0,cash
+2020-02-14,CASH,0.0,cash
+2020-02-15,CASH,0.0,cash
+2020-02-16,CASH,0.0,cash
+2020-02-17,CASH,0.0,cash
+2020-02-18,CASH,0.0,cash
+2020-02-19,CASH,0.0,cash
+2020-02-20,CASH,0.0,cash
+2020-02-21,CASH,0.0,cash
+2020-02-22,CASH,0.0,cash
+2020-02-23,CASH,0.0,cash
+2020-02-24,CASH,0.0,cash
+2020-02-25,CASH,0.0,cash
+2020-02-26,CASH,0.0,cash
+2020-02-27,CASH,0.0,cash
+2020-02-28,CASH,0.0,cash
+2020-02-29,CASH,0.0,cash
+2020-03-01,CASH,0.0,cash
+2020-03-02,CASH,0.0,BTC below 150d -> cash
+2020-03-03,CASH,0.0,BTC below 150d -> cash
+2020-03-04,CASH,0.0,BTC below 150d -> cash
+2020-03-05,CASH,0.0,BTC below 150d -> cash
+2020-03-06,LINK,0.471,strongest +6% / 21d
+2020-03-07,CASH,0.0,BTC below 150d -> cash
+2020-03-08,CASH,0.0,BTC below 150d -> cash
+2020-03-09,CASH,0.0,BTC below 150d -> cash
+2020-03-10,CASH,0.0,BTC below 150d -> cash
+2020-03-11,CASH,0.0,BTC below 150d -> cash
+2020-03-12,CASH,0.0,BTC below 150d -> cash
+2020-03-13,CASH,0.0,BTC below 150d -> cash
+2020-03-14,CASH,0.0,BTC below 150d -> cash
+2020-03-15,CASH,0.0,BTC below 150d -> cash
+2020-03-16,CASH,0.0,BTC below 150d -> cash
+2020-03-17,CASH,0.0,BTC below 150d -> cash
+2020-03-18,CASH,0.0,BTC below 150d -> cash
+2020-03-19,CASH,0.0,BTC below 150d -> cash
+2020-03-20,CASH,0.0,BTC below 150d -> cash
+2020-03-21,CASH,0.0,BTC below 150d -> cash
+2020-03-22,CASH,0.0,BTC below 150d -> cash
+2020-03-23,CASH,0.0,BTC below 150d -> cash
+2020-03-24,CASH,0.0,BTC below 150d -> cash
+2020-03-25,CASH,0.0,BTC below 150d -> cash
+2020-03-26,CASH,0.0,BTC below 150d -> cash
+2020-03-27,CASH,0.0,BTC below 150d -> cash
+2020-03-28,CASH,0.0,BTC below 150d -> cash
+2020-03-29,CASH,0.0,BTC below 150d -> cash
+2020-03-30,CASH,0.0,BTC below 150d -> cash
+2020-03-31,CASH,0.0,BTC below 150d -> cash
+2020-04-01,CASH,0.0,BTC below 150d -> cash
+2020-04-02,CASH,0.0,BTC below 150d -> cash
+2020-04-03,CASH,0.0,BTC below 150d -> cash
+2020-04-04,CASH,0.0,BTC below 150d -> cash
+2020-04-05,CASH,0.0,BTC below 150d -> cash
+2020-04-06,CASH,0.0,BTC below 150d -> cash
+2020-04-07,CASH,0.0,BTC below 150d -> cash
+2020-04-08,CASH,0.0,BTC below 150d -> cash
+2020-04-09,CASH,0.0,BTC below 150d -> cash
+2020-04-10,CASH,0.0,BTC below 150d -> cash
+2020-04-11,CASH,0.0,BTC below 150d -> cash
+2020-04-12,CASH,0.0,BTC below 150d -> cash
+2020-04-13,CASH,0.0,BTC below 150d -> cash
+2020-04-14,CASH,0.0,BTC below 150d -> cash
+2020-04-15,CASH,0.0,BTC below 150d -> cash
+2020-04-16,CASH,0.0,BTC below 150d -> cash
+2020-04-17,CASH,0.0,BTC below 150d -> cash
+2020-04-18,CASH,0.0,BTC below 150d -> cash
+2020-04-19,CASH,0.0,BTC below 150d -> cash
+2020-04-20,CASH,0.0,BTC below 150d -> cash
+2020-04-21,CASH,0.0,BTC below 150d -> cash
+2020-04-22,CASH,0.0,BTC below 150d -> cash
+2020-04-23,LINK,0.544,strongest +64% / 21d
+2020-04-24,LINK,0.545,strongest +64% / 21d
+2020-04-25,LINK,0.55,strongest +64% / 21d
+2020-04-26,LINK,0.549,strongest +64% / 21d
+2020-04-27,LINK,0.574,strongest +43% / 21d
+2020-04-28,XLM,0.619,strongest +41% / 21d
+2020-04-29,ADA,0.686,strongest +41% / 21d
+2020-04-30,ADA,0.659,strongest +32% / 21d
+2020-05-01,ADA,0.618,strongest +53% / 21d
+2020-05-02,ADA,0.606,strongest +53% / 21d
+2020-05-03,XLM,0.601,strongest +49% / 21d
+2020-05-04,XLM,0.591,strongest +52% / 21d
+2020-05-05,XLM,0.59,strongest +50% / 21d
+2020-05-06,ADA,0.597,strongest +54% / 21d
+2020-05-07,ADA,0.648,strongest +49% / 21d
+2020-05-08,ADA,0.646,strongest +52% / 21d
+2020-05-09,XLM,0.663,strongest +42% / 21d
+2020-05-10,ADA,0.647,strongest +34% / 21d
+2020-05-11,ADA,0.65,strongest +41% / 21d
+2020-05-12,ADA,0.65,strongest +46% / 21d
+2020-05-13,ADA,0.643,strongest +40% / 21d
+2020-05-14,BTC,0.738,strongest +31% / 21d
+2020-05-15,BTC,0.728,strongest +24% / 21d
+2020-05-16,BTC,0.719,strongest +24% / 21d
+2020-05-17,BTC,0.744,strongest +26% / 21d
+2020-05-18,BTC,0.744,strongest +25% / 21d
+2020-05-19,BTC,0.747,strongest +26% / 21d
+2020-05-20,ADA,0.687,strongest +10% / 21d
+2020-05-21,ADA,0.708,strongest +10% / 21d
+2020-05-22,ADA,0.652,strongest +9% / 21d
+2020-05-23,ADA,0.648,strongest +8% / 21d
+2020-05-24,ADA,0.701,strongest +4% / 21d
+2020-05-25,ADA,0.666,strongest +9% / 21d
+2020-05-26,ADA,0.655,strongest +8% / 21d
+2020-05-27,ADA,0.688,strongest +13% / 21d
+2020-05-28,ADA,0.686,strongest +27% / 21d
+2020-05-29,ADA,0.566,strongest +24% / 21d
+2020-05-30,ADA,0.593,strongest +49% / 21d
+2020-05-31,ADA,0.525,strongest +55% / 21d
+2020-06-01,ADA,0.526,strongest +70% / 21d
+2020-06-02,ADA,0.51,strongest +56% / 21d
+2020-06-03,ADA,0.513,strongest +66% / 21d
+2020-06-04,ADA,0.502,strongest +74% / 21d
+2020-06-05,ADA,0.503,strongest +69% / 21d
+2020-06-06,ADA,0.496,strongest +69% / 21d
+2020-06-07,ADA,0.498,strongest +69% / 21d
+2020-06-08,ADA,0.498,strongest +59% / 21d
+2020-06-09,ADA,0.499,strongest +46% / 21d
+2020-06-10,ADA,0.511,strongest +47% / 21d
+2020-06-11,ADA,0.511,strongest +44% / 21d
+2020-06-12,ADA,0.484,strongest +43% / 21d
+2020-06-13,ADA,0.481,strongest +44% / 21d
+2020-06-14,ADA,0.481,strongest +50% / 21d
+2020-06-15,ADA,0.478,strongest +45% / 21d
+2020-06-16,ADA,0.478,strongest +48% / 21d
+2020-06-17,ADA,0.478,strongest +51% / 21d
+2020-06-18,ADA,0.479,strongest +26% / 21d
+2020-06-19,ADA,0.479,strongest +24% / 21d
+2020-06-20,ADA,0.476,strongest +3% / 21d
+2020-06-21,ADA,0.495,strongest +6% / 21d
+2020-06-22,ADA,0.5,strongest +3% / 21d
+2020-06-23,LINK,0.931,strongest +9% / 21d
+2020-06-24,LINK,0.897,strongest +5% / 21d
+2020-06-25,CASH,0.0,BTC below 150d -> cash
+2020-06-26,CASH,0.0,BTC below 150d -> cash
+2020-06-27,CASH,0.0,BTC below 150d -> cash
+2020-06-28,CASH,0.0,BTC below 150d -> cash
+2020-06-29,CASH,0.0,BTC below 150d -> cash
+2020-06-30,CASH,0.0,BTC below 150d -> cash
+2020-07-01,CASH,0.0,BTC below 150d -> cash
+2020-07-02,CASH,0.0,BTC below 150d -> cash
+2020-07-03,CASH,0.0,BTC below 150d -> cash
+2020-07-04,CASH,0.0,BTC below 150d -> cash
+2020-07-05,CASH,0.0,BTC below 150d -> cash
+2020-07-06,CASH,0.0,BTC below 150d -> cash
+2020-07-07,CASH,0.0,BTC below 150d -> cash
+2020-07-08,LINK,0.727,strongest +56% / 21d
+2020-07-09,CASH,0.0,BTC below 150d -> cash
+2020-07-10,CASH,0.0,BTC below 150d -> cash
+2020-07-11,CASH,0.0,BTC below 150d -> cash
+2020-07-12,CASH,0.0,BTC below 150d -> cash
+2020-07-13,CASH,0.0,BTC below 150d -> cash
+2020-07-14,CASH,0.0,BTC below 150d -> cash
+2020-07-15,CASH,0.0,BTC below 150d -> cash
+2020-07-16,CASH,0.0,BTC below 150d -> cash
+2020-07-17,CASH,0.0,BTC below 150d -> cash
+2020-07-18,CASH,0.0,BTC below 150d -> cash
+2020-07-19,CASH,0.0,BTC below 150d -> cash
+2020-07-20,CASH,0.0,BTC below 150d -> cash
+2020-07-21,LINK,0.477,strongest +60% / 21d
+2020-07-22,LINK,0.477,strongest +59% / 21d
+2020-07-23,LINK,0.482,strongest +64% / 21d
+2020-07-24,LINK,0.485,strongest +57% / 21d
+2020-07-25,LINK,0.477,strongest +59% / 21d
+2020-07-26,LINK,0.476,strongest +58% / 21d
+2020-07-27,ETH,1.0,strongest +33% / 21d
+2020-07-28,ETH,1.0,strongest +32% / 21d
+2020-07-29,ETH,1.0,strongest +29% / 21d
+2020-07-30,ETH,1.0,strongest +39% / 21d
+2020-07-31,ETH,1.0,strongest +44% / 21d
+2020-08-01,ETH,1.0,strongest +62% / 21d
+2020-08-02,ETH,0.904,strongest +54% / 21d
+2020-08-03,ETH,0.875,strongest +61% / 21d
+2020-08-04,ETH,0.871,strongest +62% / 21d
+2020-08-05,ETH,0.878,strongest +68% / 21d
+2020-08-06,ETH,0.9,strongest +69% / 21d
+2020-08-07,ETH,0.895,strongest +63% / 21d
+2020-08-08,ETH,0.862,strongest +69% / 21d
+2020-08-09,LINK,0.415,strongest +71% / 21d
+2020-08-10,LINK,0.412,strongest +86% / 21d
+2020-08-11,LINK,0.41,strongest +78% / 21d
+2020-08-12,LINK,0.446,strongest +120% / 21d
+2020-08-13,LINK,0.38,strongest +118% / 21d
+2020-08-14,LINK,0.391,strongest +128% / 21d
+2020-08-15,LINK,0.39,strongest +150% / 21d
+2020-08-16,LINK,0.383,strongest +151% / 21d
+2020-08-17,LINK,0.382,strongest +137% / 21d
+2020-08-18,LINK,0.369,strongest +124% / 21d
+2020-08-19,LINK,0.365,strongest +129% / 21d
+2020-08-20,LINK,0.381,strongest +117% / 21d
+2020-08-21,LINK,0.38,strongest +78% / 21d
+2020-08-22,LINK,0.356,strongest +90% / 21d
+2020-08-23,ATOM,0.418,strongest +117% / 21d
+2020-08-24,ATOM,0.337,strongest +114% / 21d
+2020-08-25,ATOM,0.334,strongest +108% / 21d
+2020-08-26,ATOM,0.336,strongest +86% / 21d
+2020-08-27,ATOM,0.333,strongest +74% / 21d
+2020-08-28,ATOM,0.329,strongest +88% / 21d
+2020-08-29,ATOM,0.331,strongest +64% / 21d
+2020-08-30,ATOM,0.328,strongest +45% / 21d
+2020-08-31,TRX,0.532,strongest +36% / 21d
+2020-09-01,TRX,0.521,strongest +72% / 21d
+2020-09-02,TRX,0.475,strongest +70% / 21d
+2020-09-03,CASH,0.0,BTC below 150d -> cash
+2020-09-04,CASH,0.0,BTC below 150d -> cash
+2020-09-05,CASH,0.0,BTC below 150d -> cash
+2020-09-06,CASH,0.0,BTC below 150d -> cash
+2020-09-07,CASH,0.0,BTC below 150d -> cash
+2020-09-08,CASH,0.0,BTC below 150d -> cash
+2020-09-09,CASH,0.0,BTC below 150d -> cash
+2020-09-10,CASH,0.0,BTC below 150d -> cash
+2020-09-11,CASH,0.0,BTC below 150d -> cash
+2020-09-12,CASH,0.0,BTC below 150d -> cash
+2020-09-13,CASH,0.0,BTC below 150d -> cash
+2020-09-14,CASH,0.0,BTC below 150d -> cash
+2020-09-15,CASH,0.0,BTC below 150d -> cash
+2020-09-16,CASH,0.0,BTC below 150d -> cash
+2020-09-17,CASH,0.0,BTC below 150d -> cash
+2020-09-18,CASH,0.0,BTC below 150d -> cash
+2020-09-19,CASH,0.0,BTC below 150d -> cash
+2020-09-20,CASH,0.0,BTC below 150d -> cash
+2020-09-21,CASH,0.0,BTC below 150d -> cash
+2020-09-22,CASH,0.0,BTC below 150d -> cash
+2020-09-23,CASH,0.0,BTC below 150d -> cash
+2020-09-24,CASH,0.0,BTC below 150d -> cash
+2020-09-25,CASH,0.0,BTC below 150d -> cash
+2020-09-26,CASH,0.0,BTC below 150d -> cash
+2020-09-27,CASH,0.0,BTC below 150d -> cash
+2020-09-28,CASH,0.0,BTC below 150d -> cash
+2020-09-29,CASH,0.0,BTC below 150d -> cash
+2020-09-30,CASH,0.0,BTC below 150d -> cash
+2020-10-01,CASH,0.0,BTC below 150d -> cash
+2020-10-02,CASH,0.0,BTC below 150d -> cash
+2020-10-03,CASH,0.0,BTC below 150d -> cash
+2020-10-04,CASH,0.0,BTC below 150d -> cash
+2020-10-05,CASH,0.0,BTC below 150d -> cash
+2020-10-06,CASH,0.0,BTC below 150d -> cash
+2020-10-07,CASH,0.0,BTC below 150d -> cash
+2020-10-08,CASH,0.0,BTC below 150d -> cash
+2020-10-09,ADA,0.637,strongest +11% / 21d
+2020-10-10,ADA,0.628,strongest +15% / 21d
+2020-10-11,ATOM,0.488,strongest +30% / 21d
+2020-10-12,ATOM,0.472,strongest +46% / 21d
+2020-10-13,ATOM,0.475,strongest +43% / 21d
+2020-10-14,ATOM,0.481,strongest +49% / 21d
+2020-10-15,ADA,0.629,strongest +29% / 21d
+2020-10-16,BNB,0.758,strongest +22% / 21d
+2020-10-17,ATOM,0.492,strongest +19% / 21d
+2020-10-18,ATOM,0.492,strongest +22% / 21d
+2020-10-19,XLM,0.982,strongest +16% / 21d
+2020-10-20,BTC,1.0,strongest +10% / 21d
+2020-10-21,BTC,1.0,strongest +19% / 21d
+2020-10-22,LINK,0.422,strongest +24% / 21d
+2020-10-23,LINK,0.41,strongest +32% / 21d
+2020-10-24,LINK,0.437,strongest +37% / 21d
+2020-10-25,LINK,0.622,strongest +29% / 21d
+2020-10-26,LTC,1.0,strongest +23% / 21d
+2020-10-27,LINK,0.638,strongest +36% / 21d
+2020-10-28,LINK,0.645,strongest +28% / 21d
+2020-10-29,BTC,1.0,strongest +23% / 21d
+2020-10-30,BTC,1.0,strongest +23% / 21d
+2020-10-31,BTC,1.0,strongest +22% / 21d
+2020-11-01,BTC,1.0,strongest +21% / 21d
+2020-11-02,BTC,1.0,strongest +17% / 21d
+2020-11-03,BTC,1.0,strongest +23% / 21d
+2020-11-04,BTC,1.0,strongest +24% / 21d
+2020-11-05,BTC,1.0,strongest +36% / 21d
+2020-11-06,BTC,1.0,strongest +38% / 21d
+2020-11-07,BTC,1.0,strongest +31% / 21d
+2020-11-08,BTC,1.0,strongest +35% / 21d
+2020-11-09,AAVE,0.314,strongest +53% / 21d
+2020-11-10,AAVE,0.321,strongest +108% / 21d
+2020-11-11,AAVE,0.304,strongest +55% / 21d
+2020-11-12,AAVE,0.287,strongest +37% / 21d
+2020-11-13,AAVE,0.29,strongest +53% / 21d
+2020-11-14,AAVE,0.277,strongest +70% / 21d
+2020-11-15,AAVE,0.282,strongest +70% / 21d
+2020-11-16,AAVE,0.285,strongest +103% / 21d
+2020-11-17,AAVE,0.281,strongest +127% / 21d
+2020-11-18,AAVE,0.28,strongest +132% / 21d
+2020-11-19,AAVE,0.285,strongest +161% / 21d
+2020-11-20,AAVE,0.294,strongest +142% / 21d
+2020-11-21,AAVE,0.294,strongest +139% / 21d
+2020-11-22,AAVE,0.292,strongest +124% / 21d
+2020-11-23,XRP,0.4,strongest +162% / 21d
+2020-11-24,XRP,0.308,strongest +190% / 21d
+2020-11-25,XRP,0.305,strongest +166% / 21d
+2020-11-26,XRP,0.298,strongest +119% / 21d
+2020-11-27,XLM,0.279,strongest +146% / 21d
+2020-11-28,XLM,0.268,strongest +152% / 21d
+2020-11-29,XRP,0.284,strongest +139% / 21d
+2020-11-30,XRP,0.283,strongest +165% / 21d
+2020-12-01,XRP,0.282,strongest +140% / 21d
+2020-12-02,XRP,0.277,strongest +146% / 21d
+2020-12-03,XRP,0.279,strongest +147% / 21d
+2020-12-04,XRP,0.278,strongest +108% / 21d
+2020-12-05,XRP,0.27,strongest +118% / 21d
+2020-12-06,XRP,0.27,strongest +130% / 21d
+2020-12-07,XRP,0.27,strongest +111% / 21d
+2020-12-08,XRP,0.27,strongest +84% / 21d
+2020-12-09,XLM,0.252,strongest +106% / 21d
+2020-12-10,XLM,0.25,strongest +91% / 21d
+2020-12-11,XLM,0.248,strongest +70% / 21d
+2020-12-12,XLM,0.246,strongest +45% / 21d
+2020-12-13,XLM,0.246,strongest +69% / 21d
+2020-12-14,XLM,0.244,strongest +28% / 21d
+2020-12-15,AAVE,0.408,strongest +30% / 21d
+2020-12-16,AAVE,0.411,strongest +42% / 21d
+2020-12-17,LTC,0.475,strongest +42% / 21d
+2020-12-18,LTC,0.466,strongest +58% / 21d
+2020-12-19,LTC,0.462,strongest +65% / 21d
+2020-12-20,LTC,0.467,strongest +45% / 21d
+2020-12-21,DOGE,0.429,strongest +34% / 21d
+2020-12-22,DOGE,0.469,strongest +36% / 21d
+2020-12-23,BTC,0.793,strongest +21% / 21d
+2020-12-24,DOGE,0.433,strongest +34% / 21d
+2020-12-25,LTC,0.423,strongest +61% / 21d
+2020-12-26,LTC,0.412,strongest +56% / 21d
+2020-12-27,LTC,0.443,strongest +53% / 21d
+2020-12-28,LTC,0.445,strongest +56% / 21d
+2020-12-29,LTC,0.446,strongest +68% / 21d
+2020-12-30,LTC,0.451,strongest +68% / 21d
+2020-12-31,DOT,0.436,strongest +93% / 21d
+2021-01-01,DOGE,0.465,strongest +85% / 21d
+2021-01-02,DOGE,0.409,strongest +234% / 21d
+2021-01-03,DOGE,0.184,strongest +203% / 21d
+2021-01-04,DOGE,0.183,strongest +204% / 21d
+2021-01-05,DOGE,0.183,strongest +212% / 21d
+2021-01-06,DOGE,0.183,strongest +206% / 21d
+2021-01-07,DOGE,0.184,strongest +162% / 21d
+2021-01-08,DOGE,0.183,strongest +152% / 21d
+2021-01-09,DOGE,0.183,strongest +160% / 21d
+2021-01-10,SOL,0.249,strongest +120% / 21d
+2021-01-11,AVAX,0.354,strongest +109% / 21d
+2021-01-12,AVAX,0.353,strongest +151% / 21d
+2021-01-13,SOL,0.243,strongest +195% / 21d
+2021-01-14,AVAX,0.337,strongest +200% / 21d
+2021-01-15,AVAX,0.335,strongest +217% / 21d
+2021-01-16,AVAX,0.334,strongest +337% / 21d
+2021-01-17,AVAX,0.285,strongest +351% / 21d
+2021-01-18,AVAX,0.285,strongest +328% / 21d
+2021-01-19,AVAX,0.282,strongest +300% / 21d
+2021-01-20,AVAX,0.28,strongest +324% / 21d
+2021-01-21,AVAX,0.285,strongest +253% / 21d
+2021-01-22,AVAX,0.279,strongest +248% / 21d
+2021-01-23,AVAX,0.28,strongest +268% / 21d
+2021-01-24,AVAX,0.279,strongest +257% / 21d
+2021-01-25,AVAX,0.28,strongest +237% / 21d
+2021-01-26,AVAX,0.279,strongest +186% / 21d
+2021-01-27,AAVE,0.328,strongest +147% / 21d
+2021-01-28,DOGE,0.185,strongest +272% / 21d
+2021-01-29,DOGE,0.043,strongest +370% / 21d
+2021-01-30,UNI,0.294,strongest +213% / 21d
+2021-01-31,DOGE,0.043,strongest +275% / 21d
+2021-02-01,DOGE,0.043,strongest +296% / 21d
+2021-02-02,DOGE,0.043,strongest +289% / 21d
+2021-02-03,DOGE,0.043,strongest +331% / 21d
+2021-02-04,DOGE,0.043,strongest +460% / 21d
+2021-02-05,DOGE,0.043,strongest +400% / 21d
+2021-02-06,DOGE,0.043,strongest +524% / 21d
+2021-02-07,DOGE,0.043,strongest +756% / 21d
+2021-02-08,DOGE,0.043,strongest +760% / 21d
+2021-02-09,DOGE,0.043,strongest +676% / 21d
+2021-02-10,DOGE,0.043,strongest +701% / 21d
+2021-02-11,DOGE,0.043,strongest +756% / 21d
+2021-02-12,DOGE,0.043,strongest +721% / 21d
+2021-02-13,DOGE,0.043,strongest +673% / 21d
+2021-02-14,DOGE,0.043,strongest +619% / 21d
+2021-02-15,DOGE,0.043,strongest +576% / 21d
+2021-02-16,DOGE,0.043,strongest +551% / 21d
+2021-02-17,DOGE,0.043,strongest +568% / 21d
+2021-02-18,BNB,0.305,strongest +361% / 21d
+2021-02-19,BNB,0.304,strongest +679% / 21d
+2021-02-20,BNB,0.2,strongest +465% / 21d
+2021-02-21,BNB,0.19,strongest +565% / 21d
+2021-02-22,BNB,0.189,strongest +420% / 21d
+2021-02-23,BNB,0.187,strongest +354% / 21d
+2021-02-24,BNB,0.182,strongest +388% / 21d
+2021-02-25,BNB,0.183,strongest +319% / 21d
+2021-02-26,BNB,0.181,strongest +227% / 21d
+2021-02-27,BNB,0.18,strongest +211% / 21d
+2021-02-28,BNB,0.18,strongest +208% / 21d
+2021-03-01,BNB,0.178,strongest +218% / 21d
+2021-03-02,BNB,0.176,strongest +124% / 21d
+2021-03-03,BNB,0.175,strongest +87% / 21d
+2021-03-04,BNB,0.176,strongest +85% / 21d
+2021-03-05,BNB,0.175,strongest +65% / 21d
+2021-03-06,BNB,0.175,strongest +70% / 21d
+2021-03-07,BNB,0.174,strongest +77% / 21d
+2021-03-08,BNB,0.177,strongest +85% / 21d
+2021-03-09,BNB,0.176,strongest +125% / 21d
+2021-03-10,SOL,0.289,strongest +72% / 21d
+2021-03-11,SOL,0.296,strongest +79% / 21d
+2021-03-12,NEAR,0.318,strongest +58% / 21d
+2021-03-13,NEAR,0.312,strongest +85% / 21d
+2021-03-14,NEAR,0.312,strongest +61% / 21d
+2021-03-15,NEAR,0.387,strongest +58% / 21d
+2021-03-16,NEAR,0.373,strongest +90% / 21d
+2021-03-17,FIL,0.483,strongest +142% / 21d
+2021-03-18,FIL,0.339,strongest +128% / 21d
+2021-03-19,FIL,0.33,strongest +136% / 21d
+2021-03-20,FIL,0.33,strongest +117% / 21d
+2021-03-21,FIL,0.329,strongest +124% / 21d
+2021-03-22,FIL,0.329,strongest +98% / 21d
+2021-03-23,FIL,0.326,strongest +116% / 21d
+2021-03-24,FIL,0.324,strongest +104% / 21d
+2021-03-25,FIL,0.338,strongest +123% / 21d
+2021-03-26,FIL,0.349,strongest +208% / 21d
+2021-03-27,FIL,0.289,strongest +228% / 21d
+2021-03-28,FIL,0.292,strongest +202% / 21d
+2021-03-29,FIL,0.288,strongest +207% / 21d
+2021-03-30,FIL,0.288,strongest +257% / 21d
+2021-03-31,FIL,0.286,strongest +350% / 21d
+2021-04-01,FIL,0.269,strongest +339% / 21d
+2021-04-02,FIL,0.268,strongest +291% / 21d
+2021-04-03,FIL,0.263,strongest +260% / 21d
+2021-04-04,FIL,0.265,strongest +240% / 21d
+2021-04-05,FIL,0.266,strongest +231% / 21d
+2021-04-06,FIL,0.265,strongest +161% / 21d
+2021-04-07,TRX,0.31,strongest +102% / 21d
+2021-04-08,TRX,0.3,strongest +132% / 21d
+2021-04-09,XRP,0.291,strongest +118% / 21d
+2021-04-10,XRP,0.291,strongest +161% / 21d
+2021-04-11,XRP,0.258,strongest +162% / 21d
+2021-04-12,XRP,0.258,strongest +170% / 21d
+2021-04-13,XRP,0.258,strongest +227% / 21d
+2021-04-14,XRP,0.251,strongest +283% / 21d
+2021-04-15,DOGE,0.332,strongest +254% / 21d
+2021-04-16,DOGE,0.247,strongest +577% / 21d
+2021-04-17,DOGE,0.145,strongest +419% / 21d
+2021-04-18,DOGE,0.141,strongest +501% / 21d
+2021-04-19,DOGE,0.14,strongest +655% / 21d
+2021-04-20,DOGE,0.139,strongest +487% / 21d
+2021-04-21,CASH,0.0,BTC below 150d -> cash
+2021-04-22,CASH,0.0,BTC below 150d -> cash
+2021-04-23,CASH,0.0,BTC below 150d -> cash
+2021-04-24,CASH,0.0,BTC below 150d -> cash
+2021-04-25,CASH,0.0,BTC below 150d -> cash
+2021-04-26,CASH,0.0,BTC below 150d -> cash
+2021-04-27,CASH,0.0,BTC below 150d -> cash
+2021-04-28,CASH,0.0,BTC below 150d -> cash
+2021-04-29,CASH,0.0,BTC below 150d -> cash
+2021-04-30,DOGE,0.133,strongest +447% / 21d
+2021-05-01,DOGE,0.133,strongest +513% / 21d
+2021-05-02,DOGE,0.133,strongest +402% / 21d
+2021-05-03,DOGE,0.133,strongest +524% / 21d
+2021-05-04,CASH,0.0,BTC below 150d -> cash
+2021-05-05,DOGE,0.133,strongest +438% / 21d
+2021-05-06,CASH,0.0,BTC below 150d -> cash
+2021-05-07,ETC,0.22,strongest +213% / 21d
+2021-05-08,ETC,0.214,strongest +238% / 21d
+2021-05-09,ETC,0.214,strongest +219% / 21d
+2021-05-10,CASH,0.0,BTC below 150d -> cash
+2021-05-11,CASH,0.0,BTC below 150d -> cash
+2021-05-12,CASH,0.0,BTC below 150d -> cash
+2021-05-13,CASH,0.0,BTC below 150d -> cash
+2021-05-14,CASH,0.0,BTC below 150d -> cash
+2021-05-15,CASH,0.0,BTC below 150d -> cash
+2021-05-16,CASH,0.0,BTC below 150d -> cash
+2021-05-17,CASH,0.0,BTC below 150d -> cash
+2021-05-18,CASH,0.0,BTC below 150d -> cash
+2021-05-19,CASH,0.0,BTC below 150d -> cash
+2021-05-20,CASH,0.0,BTC below 150d -> cash
+2021-05-21,CASH,0.0,BTC below 150d -> cash
+2021-05-22,CASH,0.0,BTC below 150d -> cash
+2021-05-23,CASH,0.0,BTC below 150d -> cash
+2021-05-24,CASH,0.0,BTC below 150d -> cash
+2021-05-25,CASH,0.0,BTC below 150d -> cash
+2021-05-26,CASH,0.0,BTC below 150d -> cash
+2021-05-27,CASH,0.0,BTC below 150d -> cash
+2021-05-28,CASH,0.0,BTC below 150d -> cash
+2021-05-29,CASH,0.0,BTC below 150d -> cash
+2021-05-30,CASH,0.0,BTC below 150d -> cash
+2021-05-31,CASH,0.0,BTC below 150d -> cash
+2021-06-01,CASH,0.0,BTC below 150d -> cash
+2021-06-02,CASH,0.0,BTC below 150d -> cash
+2021-06-03,CASH,0.0,BTC below 150d -> cash
+2021-06-04,CASH,0.0,BTC below 150d -> cash
+2021-06-05,CASH,0.0,BTC below 150d -> cash
+2021-06-06,CASH,0.0,BTC below 150d -> cash
+2021-06-07,CASH,0.0,BTC below 150d -> cash
+2021-06-08,CASH,0.0,BTC below 150d -> cash
+2021-06-09,CASH,0.0,BTC below 150d -> cash
+2021-06-10,CASH,0.0,BTC below 150d -> cash
+2021-06-11,CASH,0.0,BTC below 150d -> cash
+2021-06-12,CASH,0.0,BTC below 150d -> cash
+2021-06-13,CASH,0.0,BTC below 150d -> cash
+2021-06-14,CASH,0.0,BTC below 150d -> cash
+2021-06-15,CASH,0.0,BTC below 150d -> cash
+2021-06-16,CASH,0.0,BTC below 150d -> cash
+2021-06-17,CASH,0.0,BTC below 150d -> cash
+2021-06-18,CASH,0.0,BTC below 150d -> cash
+2021-06-19,CASH,0.0,BTC below 150d -> cash
+2021-06-20,CASH,0.0,BTC below 150d -> cash
+2021-06-21,CASH,0.0,BTC below 150d -> cash
+2021-06-22,CASH,0.0,BTC below 150d -> cash
+2021-06-23,CASH,0.0,BTC below 150d -> cash
+2021-06-24,CASH,0.0,BTC below 150d -> cash
+2021-06-25,CASH,0.0,BTC below 150d -> cash
+2021-06-26,CASH,0.0,BTC below 150d -> cash
+2021-06-27,CASH,0.0,BTC below 150d -> cash
+2021-06-28,CASH,0.0,BTC below 150d -> cash
+2021-06-29,CASH,0.0,BTC below 150d -> cash
+2021-06-30,CASH,0.0,BTC below 150d -> cash
+2021-07-01,CASH,0.0,BTC below 150d -> cash
+2021-07-02,CASH,0.0,BTC below 150d -> cash
+2021-07-03,CASH,0.0,BTC below 150d -> cash
+2021-07-04,CASH,0.0,BTC below 150d -> cash
+2021-07-05,CASH,0.0,BTC below 150d -> cash
+2021-07-06,CASH,0.0,BTC below 150d -> cash
+2021-07-07,CASH,0.0,BTC below 150d -> cash
+2021-07-08,CASH,0.0,BTC below 150d -> cash
+2021-07-09,CASH,0.0,BTC below 150d -> cash
+2021-07-10,CASH,0.0,BTC below 150d -> cash
+2021-07-11,CASH,0.0,BTC below 150d -> cash
+2021-07-12,CASH,0.0,BTC below 150d -> cash
+2021-07-13,CASH,0.0,BTC below 150d -> cash
+2021-07-14,CASH,0.0,BTC below 150d -> cash
+2021-07-15,CASH,0.0,BTC below 150d -> cash
+2021-07-16,CASH,0.0,BTC below 150d -> cash
+2021-07-17,CASH,0.0,BTC below 150d -> cash
+2021-07-18,CASH,0.0,BTC below 150d -> cash
+2021-07-19,CASH,0.0,BTC below 150d -> cash
+2021-07-20,CASH,0.0,BTC below 150d -> cash
+2021-07-21,CASH,0.0,BTC below 150d -> cash
+2021-07-22,CASH,0.0,BTC below 150d -> cash
+2021-07-23,CASH,0.0,BTC below 150d -> cash
+2021-07-24,CASH,0.0,BTC below 150d -> cash
+2021-07-25,AAVE,0.455,strongest +4% / 21d
+2021-07-26,BTC,0.982,strongest +11% / 21d
+2021-07-27,BTC,0.951,strongest +15% / 21d
+2021-07-28,BTC,0.982,strongest +18% / 21d
+2021-07-29,BTC,0.983,strongest +22% / 21d
+2021-07-30,BTC,1.0,strongest +25% / 21d
+2021-07-31,LINK,0.562,strongest +25% / 21d
+2021-08-01,LINK,0.58,strongest +20% / 21d
+2021-08-02,LINK,0.575,strongest +34% / 21d
+2021-08-03,LINK,0.566,strongest +42% / 21d
+2021-08-04,LINK,0.568,strongest +43% / 21d
+2021-08-05,LINK,0.578,strongest +53% / 21d
+2021-08-06,DOT,0.571,strongest +70% / 21d
+2021-08-07,UNI,0.584,strongest +76% / 21d
+2021-08-08,UNI,0.598,strongest +64% / 21d
+2021-08-09,UNI,0.583,strongest +80% / 21d
+2021-08-10,UNI,0.581,strongest +98% / 21d
+2021-08-11,XRP,0.744,strongest +77% / 21d
+2021-08-12,NEAR,0.639,strongest +73% / 21d
+2021-08-13,XRP,0.583,strongest +79% / 21d
+2021-08-14,XRP,0.546,strongest +111% / 21d
+2021-08-15,XRP,0.499,strongest +112% / 21d
+2021-08-16,SOL,0.491,strongest +120% / 21d
+2021-08-17,SOL,0.459,strongest +129% / 21d
+2021-08-18,SOL,0.461,strongest +161% / 21d
+2021-08-19,AVAX,0.439,strongest +147% / 21d
+2021-08-20,AVAX,0.453,strongest +202% / 21d
+2021-08-21,AVAX,0.386,strongest +223% / 21d
+2021-08-22,AVAX,0.382,strongest +241% / 21d
+2021-08-23,AVAX,0.38,strongest +258% / 21d
+2021-08-24,AVAX,0.382,strongest +342% / 21d
+2021-08-25,AVAX,0.366,strongest +238% / 21d
+2021-08-26,AVAX,0.331,strongest +199% / 21d
+2021-08-27,AVAX,0.316,strongest +239% / 21d
+2021-08-28,AVAX,0.302,strongest +217% / 21d
+2021-08-29,AVAX,0.302,strongest +220% / 21d
+2021-08-30,SOL,0.435,strongest +185% / 21d
+2021-08-31,SOL,0.424,strongest +166% / 21d
+2021-09-01,SOL,0.436,strongest +166% / 21d
+2021-09-02,SOL,0.443,strongest +212% / 21d
+2021-09-03,SOL,0.425,strongest +226% / 21d
+2021-09-04,SOL,0.414,strongest +215% / 21d
+2021-09-05,SOL,0.403,strongest +165% / 21d
+2021-09-06,SOL,0.402,strongest +164% / 21d
+2021-09-07,SOL,0.393,strongest +170% / 21d
+2021-09-08,SOL,0.403,strongest +163% / 21d
+2021-09-09,SOL,0.402,strongest +158% / 21d
+2021-09-10,SOL,0.396,strongest +128% / 21d
+2021-09-11,SOL,0.387,strongest +143% / 21d
+2021-09-12,SOL,0.388,strongest +140% / 21d
+2021-09-13,SOL,0.384,strongest +124% / 21d
+2021-09-14,SOL,0.382,strongest +125% / 21d
+2021-09-15,SOL,0.4,strongest +121% / 21d
+2021-09-16,ATOM,0.313,strongest +107% / 21d
+2021-09-17,SOL,0.409,strongest +68% / 21d
+2021-09-18,ATOM,0.308,strongest +91% / 21d
+2021-09-19,ATOM,0.291,strongest +108% / 21d
+2021-09-20,CASH,0.0,BTC below 150d -> cash
+2021-09-21,CASH,0.0,BTC below 150d -> cash
+2021-09-22,CASH,0.0,BTC below 150d -> cash
+2021-09-23,CASH,0.0,BTC below 150d -> cash
+2021-09-24,CASH,0.0,BTC below 150d -> cash
+2021-09-25,CASH,0.0,BTC below 150d -> cash
+2021-09-26,CASH,0.0,BTC below 150d -> cash
+2021-09-27,CASH,0.0,BTC below 150d -> cash
+2021-09-28,CASH,0.0,BTC below 150d -> cash
+2021-09-29,CASH,0.0,BTC below 150d -> cash
+2021-09-30,CASH,0.0,BTC below 150d -> cash
+2021-10-01,AVAX,0.309,strongest +37% / 21d
+2021-10-02,ATOM,0.25,strongest +41% / 21d
+2021-10-03,AVAX,0.316,strongest +16% / 21d
+2021-10-04,AVAX,0.317,strongest +23% / 21d
+2021-10-05,AVAX,0.315,strongest +26% / 21d
+2021-10-06,BTC,0.726,strongest +15% / 21d
+2021-10-07,BTC,0.693,strongest +13% / 21d
+2021-10-08,BTC,0.777,strongest +14% / 21d
+2021-10-09,BTC,0.782,strongest +14% / 21d
+2021-10-10,BTC,0.78,strongest +16% / 21d
+2021-10-11,BTC,0.793,strongest +34% / 21d
+2021-10-12,BTC,0.777,strongest +38% / 21d
+2021-10-13,DOT,0.458,strongest +32% / 21d
+2021-10-14,BTC,0.775,strongest +28% / 21d
+2021-10-15,BTC,0.787,strongest +44% / 21d
+2021-10-16,XLM,0.574,strongest +43% / 21d
+2021-10-17,DOT,0.413,strongest +46% / 21d
+2021-10-18,DOT,0.42,strongest +49% / 21d
+2021-10-19,DOT,0.422,strongest +57% / 21d
+2021-10-20,DOT,0.424,strongest +63% / 21d
+2021-10-21,DOT,0.466,strongest +50% / 21d
+2021-10-22,DOT,0.475,strongest +36% / 21d
+2021-10-23,DOT,0.552,strongest +37% / 21d
+2021-10-24,DOT,0.558,strongest +32% / 21d
+2021-10-25,NEAR,0.606,strongest +62% / 21d
+2021-10-26,NEAR,0.439,strongest +54% / 21d
+2021-10-27,NEAR,0.444,strongest +39% / 21d
+2021-10-28,NEAR,0.425,strongest +37% / 21d
+2021-10-29,NEAR,0.435,strongest +43% / 21d
+2021-10-30,NEAR,0.435,strongest +30% / 21d
+2021-10-31,NEAR,0.419,strongest +38% / 21d
+2021-11-01,DOT,0.592,strongest +47% / 21d
+2021-11-02,DOT,0.521,strongest +47% / 21d
+2021-11-03,SOL,0.644,strongest +64% / 21d
+2021-11-04,SOL,0.618,strongest +64% / 21d
+2021-11-05,SOL,0.621,strongest +45% / 21d
+2021-11-06,SOL,0.634,strongest +64% / 21d
+2021-11-07,AVAX,0.688,strongest +56% / 21d
+2021-11-08,AVAX,0.64,strongest +64% / 21d
+2021-11-09,AVAX,0.637,strongest +55% / 21d
+2021-11-10,AVAX,0.661,strongest +43% / 21d
+2021-11-11,AVAX,0.654,strongest +43% / 21d
+2021-11-12,LTC,0.638,strongest +31% / 21d
+2021-11-13,AVAX,0.646,strongest +49% / 21d
+2021-11-14,AVAX,0.576,strongest +48% / 21d
+2021-11-15,AVAX,0.571,strongest +35% / 21d
+2021-11-16,AVAX,0.567,strongest +43% / 21d
+2021-11-17,AVAX,0.572,strongest +75% / 21d
+2021-11-18,AVAX,0.557,strongest +56% / 21d
+2021-11-19,AVAX,0.535,strongest +72% / 21d
+2021-11-20,AVAX,0.516,strongest +102% / 21d
+2021-11-21,AVAX,0.493,strongest +99% / 21d
+2021-11-22,CASH,0.0,BTC below 150d -> cash
+2021-11-23,CASH,0.0,BTC below 150d -> cash
+2021-11-24,CASH,0.0,BTC below 150d -> cash
+2021-11-25,AVAX,0.469,strongest +51% / 21d
+2021-11-26,CASH,0.0,BTC below 150d -> cash
+2021-11-27,CASH,0.0,BTC below 150d -> cash
+2021-11-28,CASH,0.0,BTC below 150d -> cash
+2021-11-29,CASH,0.0,BTC below 150d -> cash
+2021-11-30,CASH,0.0,BTC below 150d -> cash
+2021-12-01,CASH,0.0,BTC below 150d -> cash
+2021-12-02,CASH,0.0,BTC below 150d -> cash
+2021-12-03,CASH,0.0,BTC below 150d -> cash
+2021-12-04,CASH,0.0,BTC below 150d -> cash
+2021-12-05,CASH,0.0,BTC below 150d -> cash
+2021-12-06,CASH,0.0,BTC below 150d -> cash
+2021-12-07,CASH,0.0,BTC below 150d -> cash
+2021-12-08,CASH,0.0,BTC below 150d -> cash
+2021-12-09,CASH,0.0,BTC below 150d -> cash
+2021-12-10,CASH,0.0,BTC below 150d -> cash
+2021-12-11,CASH,0.0,BTC below 150d -> cash
+2021-12-12,CASH,0.0,BTC below 150d -> cash
+2021-12-13,CASH,0.0,BTC below 150d -> cash
+2021-12-14,CASH,0.0,BTC below 150d -> cash
+2021-12-15,CASH,0.0,BTC below 150d -> cash
+2021-12-16,CASH,0.0,BTC below 150d -> cash
+2021-12-17,CASH,0.0,BTC below 150d -> cash
+2021-12-18,CASH,0.0,BTC below 150d -> cash
+2021-12-19,CASH,0.0,BTC below 150d -> cash
+2021-12-20,CASH,0.0,BTC below 150d -> cash
+2021-12-21,CASH,0.0,BTC below 150d -> cash
+2021-12-22,CASH,0.0,BTC below 150d -> cash
+2021-12-23,CASH,0.0,BTC below 150d -> cash
+2021-12-24,CASH,0.0,BTC below 150d -> cash
+2021-12-25,CASH,0.0,BTC below 150d -> cash
+2021-12-26,CASH,0.0,BTC below 150d -> cash
+2021-12-27,CASH,0.0,BTC below 150d -> cash
+2021-12-28,CASH,0.0,BTC below 150d -> cash
+2021-12-29,CASH,0.0,BTC below 150d -> cash
+2021-12-30,CASH,0.0,BTC below 150d -> cash
+2021-12-31,CASH,0.0,BTC below 150d -> cash
+2022-01-01,CASH,0.0,BTC below 150d -> cash
+2022-01-02,CASH,0.0,BTC below 150d -> cash
+2022-01-03,CASH,0.0,BTC below 150d -> cash
+2022-01-04,CASH,0.0,BTC below 150d -> cash
+2022-01-05,CASH,0.0,BTC below 150d -> cash
+2022-01-06,CASH,0.0,BTC below 150d -> cash
+2022-01-07,CASH,0.0,BTC below 150d -> cash
+2022-01-08,CASH,0.0,BTC below 150d -> cash
+2022-01-09,CASH,0.0,BTC below 150d -> cash
+2022-01-10,CASH,0.0,BTC below 150d -> cash
+2022-01-11,CASH,0.0,BTC below 150d -> cash
+2022-01-12,CASH,0.0,BTC below 150d -> cash
+2022-01-13,CASH,0.0,BTC below 150d -> cash
+2022-01-14,CASH,0.0,BTC below 150d -> cash
+2022-01-15,CASH,0.0,BTC below 150d -> cash
+2022-01-16,CASH,0.0,BTC below 150d -> cash
+2022-01-17,CASH,0.0,BTC below 150d -> cash
+2022-01-18,CASH,0.0,BTC below 150d -> cash
+2022-01-19,CASH,0.0,BTC below 150d -> cash
+2022-01-20,CASH,0.0,BTC below 150d -> cash
+2022-01-21,CASH,0.0,BTC below 150d -> cash
+2022-01-22,CASH,0.0,BTC below 150d -> cash
+2022-01-23,CASH,0.0,BTC below 150d -> cash
+2022-01-24,CASH,0.0,BTC below 150d -> cash
+2022-01-25,CASH,0.0,BTC below 150d -> cash
+2022-01-26,CASH,0.0,BTC below 150d -> cash
+2022-01-27,CASH,0.0,BTC below 150d -> cash
+2022-01-28,CASH,0.0,BTC below 150d -> cash
+2022-01-29,CASH,0.0,BTC below 150d -> cash
+2022-01-30,CASH,0.0,BTC below 150d -> cash
+2022-01-31,CASH,0.0,BTC below 150d -> cash
+2022-02-01,CASH,0.0,BTC below 150d -> cash
+2022-02-02,CASH,0.0,BTC below 150d -> cash
+2022-02-03,CASH,0.0,BTC below 150d -> cash
+2022-02-04,CASH,0.0,BTC below 150d -> cash
+2022-02-05,CASH,0.0,BTC below 150d -> cash
+2022-02-06,CASH,0.0,BTC below 150d -> cash
+2022-02-07,XRP,0.858,strongest +9% / 21d
+2022-02-08,XRP,0.58,strongest +17% / 21d
+2022-02-09,XRP,0.573,strongest +18% / 21d
+2022-02-10,CASH,0.0,BTC below 150d -> cash
+2022-02-11,CASH,0.0,BTC below 150d -> cash
+2022-02-12,CASH,0.0,BTC below 150d -> cash
+2022-02-13,CASH,0.0,BTC below 150d -> cash
+2022-02-14,CASH,0.0,BTC below 150d -> cash
+2022-02-15,ETC,0.678,strongest +39% / 21d
+2022-02-16,AVAX,0.457,strongest +45% / 21d
+2022-02-17,CASH,0.0,BTC below 150d -> cash
+2022-02-18,CASH,0.0,BTC below 150d -> cash
+2022-02-19,CASH,0.0,BTC below 150d -> cash
+2022-02-20,CASH,0.0,BTC below 150d -> cash
+2022-02-21,CASH,0.0,BTC below 150d -> cash
+2022-02-22,CASH,0.0,BTC below 150d -> cash
+2022-02-23,CASH,0.0,BTC below 150d -> cash
+2022-02-24,CASH,0.0,BTC below 150d -> cash
+2022-02-25,CASH,0.0,BTC below 150d -> cash
+2022-02-26,CASH,0.0,BTC below 150d -> cash
+2022-02-27,CASH,0.0,BTC below 150d -> cash
+2022-02-28,AVAX,0.492,strongest +2% / 21d
+2022-03-01,ATOM,0.479,strongest +3% / 21d
+2022-03-02,ATOM,0.489,strongest +4% / 21d
+2022-03-03,ATOM,0.488,strongest +17% / 21d
+2022-03-04,CASH,0.0,BTC below 150d -> cash
+2022-03-05,CASH,0.0,BTC below 150d -> cash
+2022-03-06,CASH,0.0,BTC below 150d -> cash
+2022-03-07,CASH,0.0,BTC below 150d -> cash
+2022-03-08,CASH,0.0,BTC below 150d -> cash
+2022-03-09,ATOM,0.498,strongest +5% / 21d
+2022-03-10,CASH,0.0,BTC below 150d -> cash
+2022-03-11,CASH,0.0,BTC below 150d -> cash
+2022-03-12,CASH,0.0,BTC below 150d -> cash
+2022-03-13,CASH,0.0,BTC below 150d -> cash
+2022-03-14,CASH,0.0,BTC below 150d -> cash
+2022-03-15,CASH,0.0,BTC below 150d -> cash
+2022-03-16,NEAR,0.419,strongest +26% / 21d
+2022-03-17,NEAR,0.414,strongest +26% / 21d
+2022-03-18,NEAR,0.424,strongest +27% / 21d
+2022-03-19,NEAR,0.42,strongest +24% / 21d
+2022-03-20,ETC,0.53,strongest +40% / 21d
+2022-03-21,ETC,0.5,strongest +26% / 21d
+2022-03-22,ETC,0.501,strongest +51% / 21d
+2022-03-23,ETC,0.449,strongest +53% / 21d
+2022-03-24,ETC,0.465,strongest +61% / 21d
+2022-03-25,ETC,0.464,strongest +75% / 21d
+2022-03-26,ETC,0.464,strongest +69% / 21d
+2022-03-27,ETC,0.461,strongest +81% / 21d
+2022-03-28,ETC,0.463,strongest +80% / 21d
+2022-03-29,ETC,0.461,strongest +84% / 21d
+2022-03-30,ETC,0.469,strongest +77% / 21d
+2022-03-31,ETC,0.486,strongest +78% / 21d
+2022-04-01,AAVE,0.402,strongest +110% / 21d
+2022-04-02,AAVE,0.378,strongest +98% / 21d
+2022-04-03,AAVE,0.381,strongest +110% / 21d
+2022-04-04,AAVE,0.386,strongest +101% / 21d
+2022-04-05,AAVE,0.384,strongest +81% / 21d
+2022-04-06,NEAR,0.476,strongest +41% / 21d
+2022-04-07,NEAR,0.473,strongest +63% / 21d
+2022-04-08,NEAR,0.447,strongest +54% / 21d
+2022-04-09,NEAR,0.502,strongest +55% / 21d
+2022-04-10,NEAR,0.511,strongest +48% / 21d
+2022-04-11,CASH,0.0,BTC below 150d -> cash
+2022-04-12,CASH,0.0,BTC below 150d -> cash
+2022-04-13,CASH,0.0,BTC below 150d -> cash
+2022-04-14,CASH,0.0,BTC below 150d -> cash
+2022-04-15,CASH,0.0,BTC below 150d -> cash
+2022-04-16,CASH,0.0,BTC below 150d -> cash
+2022-04-17,CASH,0.0,BTC below 150d -> cash
+2022-04-18,CASH,0.0,BTC below 150d -> cash
+2022-04-19,CASH,0.0,BTC below 150d -> cash
+2022-04-20,CASH,0.0,BTC below 150d -> cash
+2022-04-21,CASH,0.0,BTC below 150d -> cash
+2022-04-22,CASH,0.0,BTC below 150d -> cash
+2022-04-23,CASH,0.0,BTC below 150d -> cash
+2022-04-24,CASH,0.0,BTC below 150d -> cash
+2022-04-25,CASH,0.0,BTC below 150d -> cash
+2022-04-26,CASH,0.0,BTC below 150d -> cash
+2022-04-27,CASH,0.0,BTC below 150d -> cash
+2022-04-28,CASH,0.0,BTC below 150d -> cash
+2022-04-29,CASH,0.0,BTC below 150d -> cash
+2022-04-30,CASH,0.0,BTC below 150d -> cash
+2022-05-01,CASH,0.0,BTC below 150d -> cash
+2022-05-02,CASH,0.0,BTC below 150d -> cash
+2022-05-03,CASH,0.0,BTC below 150d -> cash
+2022-05-04,CASH,0.0,BTC below 150d -> cash
+2022-05-05,CASH,0.0,BTC below 150d -> cash
+2022-05-06,CASH,0.0,BTC below 150d -> cash
+2022-05-07,CASH,0.0,BTC below 150d -> cash
+2022-05-08,CASH,0.0,BTC below 150d -> cash
+2022-05-09,CASH,0.0,BTC below 150d -> cash
+2022-05-10,CASH,0.0,BTC below 150d -> cash
+2022-05-11,CASH,0.0,BTC below 150d -> cash
+2022-05-12,CASH,0.0,BTC below 150d -> cash
+2022-05-13,CASH,0.0,BTC below 150d -> cash
+2022-05-14,CASH,0.0,BTC below 150d -> cash
+2022-05-15,CASH,0.0,BTC below 150d -> cash
+2022-05-16,CASH,0.0,BTC below 150d -> cash
+2022-05-17,CASH,0.0,BTC below 150d -> cash
+2022-05-18,CASH,0.0,BTC below 150d -> cash
+2022-05-19,CASH,0.0,BTC below 150d -> cash
+2022-05-20,CASH,0.0,BTC below 150d -> cash
+2022-05-21,CASH,0.0,BTC below 150d -> cash
+2022-05-22,CASH,0.0,BTC below 150d -> cash
+2022-05-23,CASH,0.0,BTC below 150d -> cash
+2022-05-24,CASH,0.0,BTC below 150d -> cash
+2022-05-25,CASH,0.0,BTC below 150d -> cash
+2022-05-26,CASH,0.0,BTC below 150d -> cash
+2022-05-27,CASH,0.0,BTC below 150d -> cash
+2022-05-28,CASH,0.0,BTC below 150d -> cash
+2022-05-29,CASH,0.0,BTC below 150d -> cash
+2022-05-30,CASH,0.0,BTC below 150d -> cash
+2022-05-31,CASH,0.0,BTC below 150d -> cash
+2022-06-01,CASH,0.0,BTC below 150d -> cash
+2022-06-02,CASH,0.0,BTC below 150d -> cash
+2022-06-03,CASH,0.0,BTC below 150d -> cash
+2022-06-04,CASH,0.0,BTC below 150d -> cash
+2022-06-05,CASH,0.0,BTC below 150d -> cash
+2022-06-06,CASH,0.0,BTC below 150d -> cash
+2022-06-07,CASH,0.0,BTC below 150d -> cash
+2022-06-08,CASH,0.0,BTC below 150d -> cash
+2022-06-09,CASH,0.0,BTC below 150d -> cash
+2022-06-10,CASH,0.0,BTC below 150d -> cash
+2022-06-11,CASH,0.0,BTC below 150d -> cash
+2022-06-12,CASH,0.0,BTC below 150d -> cash
+2022-06-13,CASH,0.0,BTC below 150d -> cash
+2022-06-14,CASH,0.0,BTC below 150d -> cash
+2022-06-15,CASH,0.0,BTC below 150d -> cash
+2022-06-16,CASH,0.0,BTC below 150d -> cash
+2022-06-17,CASH,0.0,BTC below 150d -> cash
+2022-06-18,CASH,0.0,BTC below 150d -> cash
+2022-06-19,CASH,0.0,BTC below 150d -> cash
+2022-06-20,CASH,0.0,BTC below 150d -> cash
+2022-06-21,CASH,0.0,BTC below 150d -> cash
+2022-06-22,CASH,0.0,BTC below 150d -> cash
+2022-06-23,CASH,0.0,BTC below 150d -> cash
+2022-06-24,CASH,0.0,BTC below 150d -> cash
+2022-06-25,CASH,0.0,BTC below 150d -> cash
+2022-06-26,CASH,0.0,BTC below 150d -> cash
+2022-06-27,CASH,0.0,BTC below 150d -> cash
+2022-06-28,CASH,0.0,BTC below 150d -> cash
+2022-06-29,CASH,0.0,BTC below 150d -> cash
+2022-06-30,CASH,0.0,BTC below 150d -> cash
+2022-07-01,CASH,0.0,BTC below 150d -> cash
+2022-07-02,CASH,0.0,BTC below 150d -> cash
+2022-07-03,CASH,0.0,BTC below 150d -> cash
+2022-07-04,CASH,0.0,BTC below 150d -> cash
+2022-07-05,CASH,0.0,BTC below 150d -> cash
+2022-07-06,CASH,0.0,BTC below 150d -> cash
+2022-07-07,CASH,0.0,BTC below 150d -> cash
+2022-07-08,CASH,0.0,BTC below 150d -> cash
+2022-07-09,CASH,0.0,BTC below 150d -> cash
+2022-07-10,CASH,0.0,BTC below 150d -> cash
+2022-07-11,CASH,0.0,BTC below 150d -> cash
+2022-07-12,CASH,0.0,BTC below 150d -> cash
+2022-07-13,CASH,0.0,BTC below 150d -> cash
+2022-07-14,CASH,0.0,BTC below 150d -> cash
+2022-07-15,CASH,0.0,BTC below 150d -> cash
+2022-07-16,CASH,0.0,BTC below 150d -> cash
+2022-07-17,CASH,0.0,BTC below 150d -> cash
+2022-07-18,CASH,0.0,BTC below 150d -> cash
+2022-07-19,CASH,0.0,BTC below 150d -> cash
+2022-07-20,CASH,0.0,BTC below 150d -> cash
+2022-07-21,CASH,0.0,BTC below 150d -> cash
+2022-07-22,CASH,0.0,BTC below 150d -> cash
+2022-07-23,CASH,0.0,BTC below 150d -> cash
+2022-07-24,CASH,0.0,BTC below 150d -> cash
+2022-07-25,CASH,0.0,BTC below 150d -> cash
+2022-07-26,CASH,0.0,BTC below 150d -> cash
+2022-07-27,CASH,0.0,BTC below 150d -> cash
+2022-07-28,ETC,0.329,strongest +157% / 21d
+2022-07-29,ETC,0.31,strongest +160% / 21d
+2022-07-30,ETC,0.31,strongest +149% / 21d
+2022-07-31,ETC,0.309,strongest +141% / 21d
+2022-08-01,ETC,0.305,strongest +146% / 21d
+2022-08-02,ETC,0.302,strongest +164% / 21d
+2022-08-03,ETC,0.303,strongest +150% / 21d
+2022-08-04,ETC,0.302,strongest +136% / 21d
+2022-08-05,ETC,0.302,strongest +155% / 21d
+2022-08-06,ETC,0.3,strongest +119% / 21d
+2022-08-07,ETC,0.299,strongest +96% / 21d
+2022-08-08,ETC,0.299,strongest +51% / 21d
+2022-08-09,ETC,0.299,strongest +44% / 21d
+2022-08-10,ETC,0.299,strongest +66% / 21d
+2022-08-11,ETC,0.303,strongest +60% / 21d
+2022-08-12,ETC,0.305,strongest +74% / 21d
+2022-08-13,ETC,0.305,strongest +71% / 21d
+2022-08-14,ETC,0.304,strongest +63% / 21d
+2022-08-15,ETC,0.301,strongest +80% / 21d
+2022-08-16,FIL,0.35,strongest +59% / 21d
+2022-08-17,FIL,0.351,strongest +45% / 21d
+2022-08-18,FIL,0.35,strongest +26% / 21d
+2022-08-19,CASH,0.0,BTC below 150d -> cash
+2022-08-20,CASH,0.0,BTC below 150d -> cash
+2022-08-21,CASH,0.0,BTC below 150d -> cash
+2022-08-22,CASH,0.0,BTC below 150d -> cash
+2022-08-23,CASH,0.0,BTC below 150d -> cash
+2022-08-24,CASH,0.0,BTC below 150d -> cash
+2022-08-25,CASH,0.0,BTC below 150d -> cash
+2022-08-26,CASH,0.0,BTC below 150d -> cash
+2022-08-27,CASH,0.0,BTC below 150d -> cash
+2022-08-28,CASH,0.0,BTC below 150d -> cash
+2022-08-29,CASH,0.0,BTC below 150d -> cash
+2022-08-30,CASH,0.0,BTC below 150d -> cash
+2022-08-31,CASH,0.0,BTC below 150d -> cash
+2022-09-01,CASH,0.0,BTC below 150d -> cash
+2022-09-02,CASH,0.0,BTC below 150d -> cash
+2022-09-03,CASH,0.0,BTC below 150d -> cash
+2022-09-04,CASH,0.0,BTC below 150d -> cash
+2022-09-05,CASH,0.0,BTC below 150d -> cash
+2022-09-06,CASH,0.0,BTC below 150d -> cash
+2022-09-07,CASH,0.0,BTC below 150d -> cash
+2022-09-08,CASH,0.0,BTC below 150d -> cash
+2022-09-09,CASH,0.0,BTC below 150d -> cash
+2022-09-10,CASH,0.0,BTC below 150d -> cash
+2022-09-11,CASH,0.0,BTC below 150d -> cash
+2022-09-12,ATOM,0.532,strongest +40% / 21d
+2022-09-13,CASH,0.0,BTC below 150d -> cash
+2022-09-14,CASH,0.0,BTC below 150d -> cash
+2022-09-15,CASH,0.0,BTC below 150d -> cash
+2022-09-16,CASH,0.0,BTC below 150d -> cash
+2022-09-17,CASH,0.0,BTC below 150d -> cash
+2022-09-18,CASH,0.0,BTC below 150d -> cash
+2022-09-19,CASH,0.0,BTC below 150d -> cash
+2022-09-20,CASH,0.0,BTC below 150d -> cash
+2022-09-21,CASH,0.0,BTC below 150d -> cash
+2022-09-22,CASH,0.0,BTC below 150d -> cash
+2022-09-23,CASH,0.0,BTC below 150d -> cash
+2022-09-24,CASH,0.0,BTC below 150d -> cash
+2022-09-25,CASH,0.0,BTC below 150d -> cash
+2022-09-26,CASH,0.0,BTC below 150d -> cash
+2022-09-27,CASH,0.0,BTC below 150d -> cash
+2022-09-28,CASH,0.0,BTC below 150d -> cash
+2022-09-29,CASH,0.0,BTC below 150d -> cash
+2022-09-30,CASH,0.0,BTC below 150d -> cash
+2022-10-01,CASH,0.0,BTC below 150d -> cash
+2022-10-02,CASH,0.0,BTC below 150d -> cash
+2022-10-03,CASH,0.0,BTC below 150d -> cash
+2022-10-04,CASH,0.0,BTC below 150d -> cash
+2022-10-05,CASH,0.0,BTC below 150d -> cash
+2022-10-06,CASH,0.0,BTC below 150d -> cash
+2022-10-07,CASH,0.0,BTC below 150d -> cash
+2022-10-08,CASH,0.0,BTC below 150d -> cash
+2022-10-09,CASH,0.0,BTC below 150d -> cash
+2022-10-10,CASH,0.0,BTC below 150d -> cash
+2022-10-11,CASH,0.0,BTC below 150d -> cash
+2022-10-12,CASH,0.0,BTC below 150d -> cash
+2022-10-13,CASH,0.0,BTC below 150d -> cash
+2022-10-14,CASH,0.0,BTC below 150d -> cash
+2022-10-15,CASH,0.0,BTC below 150d -> cash
+2022-10-16,CASH,0.0,BTC below 150d -> cash
+2022-10-17,CASH,0.0,BTC below 150d -> cash
+2022-10-18,CASH,0.0,BTC below 150d -> cash
+2022-10-19,CASH,0.0,BTC below 150d -> cash
+2022-10-20,CASH,0.0,BTC below 150d -> cash
+2022-10-21,CASH,0.0,BTC below 150d -> cash
+2022-10-22,CASH,0.0,BTC below 150d -> cash
+2022-10-23,CASH,0.0,BTC below 150d -> cash
+2022-10-24,CASH,0.0,BTC below 150d -> cash
+2022-10-25,ETH,1.0,strongest +7% / 21d
+2022-10-26,ETH,1.0,strongest +16% / 21d
+2022-10-27,DOGE,0.839,strongest +21% / 21d
+2022-10-28,DOGE,0.817,strongest +34% / 21d
+2022-10-29,DOGE,0.762,strongest +98% / 21d
+2022-10-30,DOGE,0.348,strongest +90% / 21d
+2022-10-31,DOGE,0.345,strongest +114% / 21d
+2022-11-01,DOGE,0.345,strongest +136% / 21d
+2022-11-02,DOGE,0.341,strongest +113% / 21d
+2022-11-03,DOGE,0.33,strongest +106% / 21d
+2022-11-04,DOGE,0.33,strongest +115% / 21d
+2022-11-05,DOGE,0.331,strongest +113% / 21d
+2022-11-06,DOGE,0.331,strongest +95% / 21d
+2022-11-07,DOGE,0.326,strongest +85% / 21d
+2022-11-08,CASH,0.0,BTC below 150d -> cash
+2022-11-09,CASH,0.0,BTC below 150d -> cash
+2022-11-10,CASH,0.0,BTC below 150d -> cash
+2022-11-11,CASH,0.0,BTC below 150d -> cash
+2022-11-12,CASH,0.0,BTC below 150d -> cash
+2022-11-13,CASH,0.0,BTC below 150d -> cash
+2022-11-14,CASH,0.0,BTC below 150d -> cash
+2022-11-15,CASH,0.0,BTC below 150d -> cash
+2022-11-16,CASH,0.0,BTC below 150d -> cash
+2022-11-17,CASH,0.0,BTC below 150d -> cash
+2022-11-18,CASH,0.0,BTC below 150d -> cash
+2022-11-19,CASH,0.0,BTC below 150d -> cash
+2022-11-20,CASH,0.0,BTC below 150d -> cash
+2022-11-21,CASH,0.0,BTC below 150d -> cash
+2022-11-22,CASH,0.0,BTC below 150d -> cash
+2022-11-23,CASH,0.0,BTC below 150d -> cash
+2022-11-24,CASH,0.0,BTC below 150d -> cash
+2022-11-25,CASH,0.0,BTC below 150d -> cash
+2022-11-26,CASH,0.0,BTC below 150d -> cash
+2022-11-27,CASH,0.0,BTC below 150d -> cash
+2022-11-28,CASH,0.0,BTC below 150d -> cash
+2022-11-29,CASH,0.0,BTC below 150d -> cash
+2022-11-30,CASH,0.0,BTC below 150d -> cash
+2022-12-01,CASH,0.0,BTC below 150d -> cash
+2022-12-02,CASH,0.0,BTC below 150d -> cash
+2022-12-03,CASH,0.0,BTC below 150d -> cash
+2022-12-04,CASH,0.0,BTC below 150d -> cash
+2022-12-05,CASH,0.0,BTC below 150d -> cash
+2022-12-06,CASH,0.0,BTC below 150d -> cash
+2022-12-07,CASH,0.0,BTC below 150d -> cash
+2022-12-08,CASH,0.0,BTC below 150d -> cash
+2022-12-09,CASH,0.0,BTC below 150d -> cash
+2022-12-10,CASH,0.0,BTC below 150d -> cash
+2022-12-11,CASH,0.0,BTC below 150d -> cash
+2022-12-12,CASH,0.0,BTC below 150d -> cash
+2022-12-13,CASH,0.0,BTC below 150d -> cash
+2022-12-14,CASH,0.0,BTC below 150d -> cash
+2022-12-15,CASH,0.0,BTC below 150d -> cash
+2022-12-16,CASH,0.0,BTC below 150d -> cash
+2022-12-17,CASH,0.0,BTC below 150d -> cash
+2022-12-18,CASH,0.0,BTC below 150d -> cash
+2022-12-19,CASH,0.0,BTC below 150d -> cash
+2022-12-20,CASH,0.0,BTC below 150d -> cash
+2022-12-21,CASH,0.0,BTC below 150d -> cash
+2022-12-22,CASH,0.0,BTC below 150d -> cash
+2022-12-23,CASH,0.0,BTC below 150d -> cash
+2022-12-24,CASH,0.0,BTC below 150d -> cash
+2022-12-25,CASH,0.0,BTC below 150d -> cash
+2022-12-26,CASH,0.0,BTC below 150d -> cash
+2022-12-27,CASH,0.0,BTC below 150d -> cash
+2022-12-28,CASH,0.0,BTC below 150d -> cash
+2022-12-29,CASH,0.0,BTC below 150d -> cash
+2022-12-30,CASH,0.0,BTC below 150d -> cash
+2022-12-31,CASH,0.0,BTC below 150d -> cash
+2023-01-01,CASH,0.0,BTC below 150d -> cash
+2023-01-02,CASH,0.0,BTC below 150d -> cash
+2023-01-03,CASH,0.0,BTC below 150d -> cash
+2023-01-04,CASH,0.0,BTC below 150d -> cash
+2023-01-05,CASH,0.0,BTC below 150d -> cash
+2023-01-06,ETC,0.6,strongest +28% / 21d
+2023-01-07,ETC,0.559,strongest +24% / 21d
+2023-01-08,ETC,0.559,strongest +28% / 21d
+2023-01-09,SOL,0.532,strongest +36% / 21d
+2023-01-10,SOL,0.499,strongest +32% / 21d
+2023-01-11,NEAR,0.629,strongest +39% / 21d
+2023-01-12,SOL,0.5,strongest +40% / 21d
+2023-01-13,SOL,0.503,strongest +55% / 21d
+2023-01-14,SOL,0.485,strongest +113% / 21d
+2023-01-15,SOL,0.362,strongest +101% / 21d
+2023-01-16,SOL,0.377,strongest +108% / 21d
+2023-01-17,SOL,0.376,strongest +106% / 21d
+2023-01-18,SOL,0.375,strongest +113% / 21d
+2023-01-19,SOL,0.366,strongest +123% / 21d
+2023-01-20,SOL,0.366,strongest +158% / 21d
+2023-01-21,SOL,0.346,strongest +146% / 21d
+2023-01-22,SOL,0.345,strongest +143% / 21d
+2023-01-23,SOL,0.344,strongest +116% / 21d
+2023-01-24,NEAR,0.547,strongest +77% / 21d
+2023-01-25,SOL,0.341,strongest +83% / 21d
+2023-01-26,SOL,0.34,strongest +81% / 21d
+2023-01-27,SOL,0.341,strongest +81% / 21d
+2023-01-28,SOL,0.357,strongest +83% / 21d
+2023-01-29,SOL,0.357,strongest +80% / 21d
+2023-01-30,AVAX,0.509,strongest +62% / 21d
+2023-01-31,AVAX,0.495,strongest +56% / 21d
+2023-02-01,SOL,0.345,strongest +53% / 21d
+2023-02-02,SOL,0.352,strongest +47% / 21d
+2023-02-03,FIL,0.518,strongest +41% / 21d
+2023-02-04,AVAX,0.496,strongest +24% / 21d
+2023-02-05,AVAX,0.498,strongest +19% / 21d
+2023-02-06,AVAX,0.489,strongest +17% / 21d
+2023-02-07,ATOM,0.7,strongest +23% / 21d
+2023-02-08,NEAR,0.515,strongest +34% / 21d
+2023-02-09,ATOM,0.701,strongest +13% / 21d
+2023-02-10,ATOM,0.631,strongest +4% / 21d
+2023-02-11,LTC,0.935,strongest +7% / 21d
+2023-02-12,LTC,0.94,strongest +6% / 21d
+2023-02-13,TRX,1.0,strongest +5% / 21d
+2023-02-14,TRX,1.0,strongest +11% / 21d
+2023-02-15,LTC,0.9,strongest +15% / 21d
+2023-02-16,LTC,0.85,strongest +13% / 21d
+2023-02-17,FIL,0.551,strongest +41% / 21d
+2023-02-18,FIL,0.347,strongest +43% / 21d
+2023-02-19,FIL,0.346,strongest +54% / 21d
+2023-02-20,FIL,0.341,strongest +67% / 21d
+2023-02-21,FIL,0.341,strongest +56% / 21d
+2023-02-22,FIL,0.343,strongest +41% / 21d
+2023-02-23,FIL,0.342,strongest +43% / 21d
+2023-02-24,FIL,0.347,strongest +21% / 21d
+2023-02-25,FIL,0.337,strongest +21% / 21d
+2023-02-26,FIL,0.337,strongest +30% / 21d
+2023-02-27,FIL,0.337,strongest +34% / 21d
+2023-02-28,FIL,0.337,strongest +17% / 21d
+2023-03-01,FIL,0.335,strongest +33% / 21d
+2023-03-02,FIL,0.332,strongest +44% / 21d
+2023-03-03,FIL,0.33,strongest +29% / 21d
+2023-03-04,FIL,0.327,strongest +16% / 21d
+2023-03-05,FIL,0.326,strongest +25% / 21d
+2023-03-06,FIL,0.326,strongest +25% / 21d
+2023-03-07,CASH,0.0,BTC below 150d -> cash
+2023-03-08,CASH,0.0,BTC below 150d -> cash
+2023-03-09,CASH,0.0,BTC below 150d -> cash
+2023-03-10,CASH,0.0,BTC below 150d -> cash
+2023-03-11,CASH,0.0,BTC below 150d -> cash
+2023-03-12,CASH,0.0,BTC below 150d -> cash
+2023-03-13,CASH,0.0,no coin trending up -> cash
+2023-03-14,ETH,0.982,strongest +2% / 21d
+2023-03-15,BTC,0.866,strongest +0% / 21d
+2023-03-16,BNB,1.0,strongest +7% / 21d
+2023-03-17,BTC,0.858,strongest +18% / 21d
+2023-03-18,BTC,0.859,strongest +16% / 21d
+2023-03-19,BTC,0.87,strongest +19% / 21d
+2023-03-20,BTC,0.875,strongest +18% / 21d
+2023-03-21,XRP,1.0,strongest +25% / 21d
+2023-03-22,BTC,0.877,strongest +15% / 21d
+2023-03-23,BTC,0.867,strongest +21% / 21d
+2023-03-24,BTC,0.859,strongest +23% / 21d
+2023-03-25,BTC,0.848,strongest +23% / 21d
+2023-03-26,BTC,0.851,strongest +25% / 21d
+2023-03-27,XRP,0.555,strongest +30% / 21d
+2023-03-28,XRP,0.545,strongest +35% / 21d
+2023-03-29,XRP,0.534,strongest +39% / 21d
+2023-03-30,XRP,0.53,strongest +43% / 21d
+2023-03-31,XRP,0.528,strongest +45% / 21d
+2023-04-01,XRP,0.528,strongest +40% / 21d
+2023-04-02,XRP,0.52,strongest +40% / 21d
+2023-04-03,XRP,0.52,strongest +33% / 21d
+2023-04-04,XRP,0.514,strongest +35% / 21d
+2023-04-05,XRP,0.516,strongest +41% / 21d
+2023-04-06,XRP,0.516,strongest +38% / 21d
+2023-04-07,XRP,0.516,strongest +35% / 21d
+2023-04-08,XRP,0.516,strongest +35% / 21d
+2023-04-09,XRP,0.523,strongest +31% / 21d
+2023-04-10,XRP,0.523,strongest +39% / 21d
+2023-04-11,LTC,0.731,strongest +14% / 21d
+2023-04-12,XRP,0.524,strongest +20% / 21d
+2023-04-13,XRP,0.522,strongest +15% / 21d
+2023-04-14,XRP,0.522,strongest +23% / 21d
+2023-04-15,ADA,0.864,strongest +29% / 21d
+2023-04-16,ADA,0.86,strongest +27% / 21d
+2023-04-17,ADA,0.91,strongest +26% / 21d
+2023-04-18,DOGE,0.61,strongest +28% / 21d
+2023-04-19,DOGE,0.609,strongest +16% / 21d
+2023-04-20,DOGE,0.597,strongest +13% / 21d
+2023-04-21,DOGE,0.604,strongest +2% / 21d
+2023-04-22,BNB,1.0,strongest +5% / 21d
+2023-04-23,BNB,1.0,strongest +5% / 21d
+2023-04-24,BNB,1.0,strongest +7% / 21d
+2023-04-25,BNB,1.0,strongest +9% / 21d
+2023-04-26,BNB,1.0,strongest +5% / 21d
+2023-04-27,SOL,0.899,strongest +8% / 21d
+2023-04-28,SOL,0.879,strongest +14% / 21d
+2023-04-29,SOL,0.869,strongest +16% / 21d
+2023-04-30,SOL,0.878,strongest +12% / 21d
+2023-05-01,SOL,0.88,strongest +5% / 21d
+2023-05-02,TRX,1.0,strongest +4% / 21d
+2023-05-03,TRX,1.0,strongest +6% / 21d
+2023-05-04,TRX,1.0,strongest +6% / 21d
+2023-05-05,TRX,1.0,strongest +7% / 21d
+2023-05-06,TRX,1.0,strongest +7% / 21d
+2023-05-07,TRX,1.0,strongest +4% / 21d
+2023-05-08,CASH,0.0,BTC below 150d -> cash
+2023-05-09,CASH,0.0,BTC below 150d -> cash
+2023-05-10,CASH,0.0,BTC below 150d -> cash
+2023-05-11,CASH,0.0,BTC below 150d -> cash
+2023-05-12,CASH,0.0,BTC below 150d -> cash
+2023-05-13,CASH,0.0,BTC below 150d -> cash
+2023-05-14,CASH,0.0,BTC below 150d -> cash
+2023-05-15,CASH,0.0,BTC below 150d -> cash
+2023-05-16,CASH,0.0,BTC below 150d -> cash
+2023-05-17,CASH,0.0,BTC below 150d -> cash
+2023-05-18,CASH,0.0,BTC below 150d -> cash
+2023-05-19,CASH,0.0,BTC below 150d -> cash
+2023-05-20,CASH,0.0,BTC below 150d -> cash
+2023-05-21,CASH,0.0,BTC below 150d -> cash
+2023-05-22,CASH,0.0,BTC below 150d -> cash
+2023-05-23,CASH,0.0,BTC below 150d -> cash
+2023-05-24,CASH,0.0,BTC below 150d -> cash
+2023-05-25,CASH,0.0,BTC below 150d -> cash
+2023-05-26,CASH,0.0,BTC below 150d -> cash
+2023-05-27,CASH,0.0,BTC below 150d -> cash
+2023-05-28,CASH,0.0,BTC below 150d -> cash
+2023-05-29,CASH,0.0,BTC below 150d -> cash
+2023-05-30,CASH,0.0,BTC below 150d -> cash
+2023-05-31,CASH,0.0,BTC below 150d -> cash
+2023-06-01,CASH,0.0,BTC below 150d -> cash
+2023-06-02,CASH,0.0,BTC below 150d -> cash
+2023-06-03,CASH,0.0,BTC below 150d -> cash
+2023-06-04,CASH,0.0,BTC below 150d -> cash
+2023-06-05,CASH,0.0,BTC below 150d -> cash
+2023-06-06,CASH,0.0,BTC below 150d -> cash
+2023-06-07,CASH,0.0,BTC below 150d -> cash
+2023-06-08,CASH,0.0,BTC below 150d -> cash
+2023-06-09,CASH,0.0,BTC below 150d -> cash
+2023-06-10,CASH,0.0,BTC below 150d -> cash
+2023-06-11,CASH,0.0,BTC below 150d -> cash
+2023-06-12,CASH,0.0,BTC below 150d -> cash
+2023-06-13,CASH,0.0,BTC below 150d -> cash
+2023-06-14,CASH,0.0,BTC below 150d -> cash
+2023-06-15,CASH,0.0,BTC below 150d -> cash
+2023-06-16,CASH,0.0,BTC below 150d -> cash
+2023-06-17,CASH,0.0,BTC below 150d -> cash
+2023-06-18,CASH,0.0,BTC below 150d -> cash
+2023-06-19,CASH,0.0,BTC below 150d -> cash
+2023-06-20,BTC,1.0,strongest +2% / 21d
+2023-06-21,BCH,1.0,strongest +20% / 21d
+2023-06-22,BCH,0.628,strongest +18% / 21d
+2023-06-23,BCH,0.626,strongest +59% / 21d
+2023-06-24,BCH,0.383,strongest +85% / 21d
+2023-06-25,BCH,0.364,strongest +68% / 21d
+2023-06-26,BCH,0.355,strongest +106% / 21d
+2023-06-27,BCH,0.343,strongest +100% / 21d
+2023-06-28,BCH,0.343,strongest +102% / 21d
+2023-06-29,BCH,0.342,strongest +126% / 21d
+2023-06-30,BCH,0.337,strongest +174% / 21d
+2023-07-01,BCH,0.32,strongest +182% / 21d
+2023-07-02,BCH,0.317,strongest +191% / 21d
+2023-07-03,BCH,0.318,strongest +184% / 21d
+2023-07-04,BCH,0.316,strongest +159% / 21d
+2023-07-05,BCH,0.311,strongest +167% / 21d
+2023-07-06,BCH,0.315,strongest +162% / 21d
+2023-07-07,BCH,0.315,strongest +158% / 21d
+2023-07-08,BCH,0.317,strongest +155% / 21d
+2023-07-09,BCH,0.316,strongest +148% / 21d
+2023-07-10,BCH,0.315,strongest +157% / 21d
+2023-07-11,BCH,0.321,strongest +149% / 21d
+2023-07-12,BCH,0.321,strongest +108% / 21d
+2023-07-13,BCH,0.322,strongest +105% / 21d
+2023-07-14,SOL,0.635,strongest +56% / 21d
+2023-07-15,SOL,0.65,strongest +65% / 21d
+2023-07-16,SOL,0.649,strongest +62% / 21d
+2023-07-17,SOL,0.648,strongest +65% / 21d
+2023-07-18,XRP,0.229,strongest +61% / 21d
+2023-07-19,XRP,0.229,strongest +76% / 21d
+2023-07-20,XRP,0.228,strongest +67% / 21d
+2023-07-21,XRP,0.228,strongest +63% / 21d
+2023-07-22,XRP,0.227,strongest +55% / 21d
+2023-07-23,XRP,0.227,strongest +52% / 21d
+2023-07-24,XRP,0.227,strongest +44% / 21d
+2023-07-25,XRP,0.226,strongest +45% / 21d
+2023-07-26,XLM,0.251,strongest +55% / 21d
+2023-07-27,XLM,0.25,strongest +66% / 21d
+2023-07-28,XLM,0.253,strongest +64% / 21d
+2023-07-29,XLM,0.253,strongest +59% / 21d
+2023-07-30,XLM,0.253,strongest +58% / 21d
+2023-07-31,XLM,0.254,strongest +50% / 21d
+2023-08-01,XLM,0.253,strongest +56% / 21d
+2023-08-02,XLM,0.254,strongest +50% / 21d
+2023-08-03,DOGE,0.889,strongest +4% / 21d
+2023-08-04,DOGE,0.888,strongest +7% / 21d
+2023-08-05,CASH,0.0,BTC below 150d -> cash
+2023-08-06,CASH,0.0,BTC below 150d -> cash
+2023-08-07,XLM,0.253,strongest +11% / 21d
+2023-08-08,DOGE,0.898,strongest +9% / 21d
+2023-08-09,LINK,0.573,strongest +11% / 21d
+2023-08-10,DOGE,0.897,strongest +7% / 21d
+2023-08-11,DOGE,0.898,strongest +3% / 21d
+2023-08-12,CASH,0.0,BTC below 150d -> cash
+2023-08-13,CASH,0.0,BTC below 150d -> cash
+2023-08-14,CASH,0.0,BTC below 150d -> cash
+2023-08-15,CASH,0.0,BTC below 150d -> cash
+2023-08-16,CASH,0.0,BTC below 150d -> cash
+2023-08-17,CASH,0.0,BTC below 150d -> cash
+2023-08-18,CASH,0.0,BTC below 150d -> cash
+2023-08-19,CASH,0.0,BTC below 150d -> cash
+2023-08-20,CASH,0.0,BTC below 150d -> cash
+2023-08-21,CASH,0.0,BTC below 150d -> cash
+2023-08-22,CASH,0.0,BTC below 150d -> cash
+2023-08-23,CASH,0.0,BTC below 150d -> cash
+2023-08-24,CASH,0.0,BTC below 150d -> cash
+2023-08-25,CASH,0.0,BTC below 150d -> cash
+2023-08-26,CASH,0.0,BTC below 150d -> cash
+2023-08-27,CASH,0.0,BTC below 150d -> cash
+2023-08-28,CASH,0.0,BTC below 150d -> cash
+2023-08-29,CASH,0.0,BTC below 150d -> cash
+2023-08-30,CASH,0.0,BTC below 150d -> cash
+2023-08-31,CASH,0.0,BTC below 150d -> cash
+2023-09-01,CASH,0.0,BTC below 150d -> cash
+2023-09-02,CASH,0.0,BTC below 150d -> cash
+2023-09-03,CASH,0.0,BTC below 150d -> cash
+2023-09-04,CASH,0.0,BTC below 150d -> cash
+2023-09-05,CASH,0.0,BTC below 150d -> cash
+2023-09-06,CASH,0.0,BTC below 150d -> cash
+2023-09-07,CASH,0.0,BTC below 150d -> cash
+2023-09-08,CASH,0.0,BTC below 150d -> cash
+2023-09-09,CASH,0.0,BTC below 150d -> cash
+2023-09-10,CASH,0.0,BTC below 150d -> cash
+2023-09-11,CASH,0.0,BTC below 150d -> cash
+2023-09-12,CASH,0.0,BTC below 150d -> cash
+2023-09-13,CASH,0.0,BTC below 150d -> cash
+2023-09-14,CASH,0.0,BTC below 150d -> cash
+2023-09-15,CASH,0.0,BTC below 150d -> cash
+2023-09-16,CASH,0.0,BTC below 150d -> cash
+2023-09-17,CASH,0.0,BTC below 150d -> cash
+2023-09-18,CASH,0.0,BTC below 150d -> cash
+2023-09-19,CASH,0.0,BTC below 150d -> cash
+2023-09-20,CASH,0.0,BTC below 150d -> cash
+2023-09-21,CASH,0.0,BTC below 150d -> cash
+2023-09-22,CASH,0.0,BTC below 150d -> cash
+2023-09-23,CASH,0.0,BTC below 150d -> cash
+2023-09-24,CASH,0.0,BTC below 150d -> cash
+2023-09-25,CASH,0.0,BTC below 150d -> cash
+2023-09-26,CASH,0.0,BTC below 150d -> cash
+2023-09-27,CASH,0.0,BTC below 150d -> cash
+2023-09-28,CASH,0.0,BTC below 150d -> cash
+2023-09-29,CASH,0.0,BTC below 150d -> cash
+2023-09-30,CASH,0.0,BTC below 150d -> cash
+2023-10-01,AAVE,1.0,strongest +34% / 21d
+2023-10-02,BCH,1.0,strongest +34% / 21d
+2023-10-03,SOL,0.94,strongest +32% / 21d
+2023-10-04,LINK,0.959,strongest +27% / 21d
+2023-10-05,AAVE,0.923,strongest +23% / 21d
+2023-10-06,AAVE,0.924,strongest +23% / 21d
+2023-10-07,SOL,0.948,strongest +22% / 21d
+2023-10-08,LINK,0.931,strongest +25% / 21d
+2023-10-09,SOL,0.953,strongest +12% / 21d
+2023-10-10,SOL,0.914,strongest +10% / 21d
+2023-10-11,SOL,0.983,strongest +8% / 21d
+2023-10-12,SOL,1.0,strongest +9% / 21d
+2023-10-13,SOL,0.975,strongest +12% / 21d
+2023-10-14,SOL,0.975,strongest +13% / 21d
+2023-10-15,SOL,0.981,strongest +13% / 21d
+2023-10-16,SOL,0.982,strongest +24% / 21d
+2023-10-17,SOL,0.88,strongest +26% / 21d
+2023-10-18,SOL,0.886,strongest +22% / 21d
+2023-10-19,SOL,0.892,strongest +25% / 21d
+2023-10-20,SOL,0.856,strongest +33% / 21d
+2023-10-21,SOL,0.8,strongest +37% / 21d
+2023-10-22,LINK,0.714,strongest +27% / 21d
+2023-10-23,LINK,0.63,strongest +42% / 21d
+2023-10-24,LINK,0.629,strongest +40% / 21d
+2023-10-25,LINK,0.632,strongest +44% / 21d
+2023-10-26,LINK,0.636,strongest +46% / 21d
+2023-10-27,LINK,0.638,strongest +46% / 21d
+2023-10-28,LINK,0.64,strongest +45% / 21d
+2023-10-29,LINK,0.635,strongest +45% / 21d
+2023-10-30,SOL,0.673,strongest +58% / 21d
+2023-10-31,SOL,0.668,strongest +74% / 21d
+2023-11-01,SOL,0.688,strongest +87% / 21d
+2023-11-02,SOL,0.68,strongest +89% / 21d
+2023-11-03,SOL,0.671,strongest +81% / 21d
+2023-11-04,SOL,0.672,strongest +93% / 21d
+2023-11-05,SOL,0.665,strongest +88% / 21d
+2023-11-06,SOL,0.652,strongest +76% / 21d
+2023-11-07,SOL,0.655,strongest +80% / 21d
+2023-11-08,LINK,0.645,strongest +103% / 21d
+2023-11-09,LINK,0.606,strongest +100% / 21d
+2023-11-10,SOL,0.683,strongest +110% / 21d
+2023-11-11,SOL,0.512,strongest +92% / 21d
+2023-11-12,SOL,0.519,strongest +94% / 21d
+2023-11-13,SOL,0.516,strongest +62% / 21d
+2023-11-14,SOL,0.488,strongest +89% / 21d
+2023-11-15,SOL,0.481,strongest +102% / 21d
+2023-11-16,AVAX,0.468,strongest +97% / 21d
+2023-11-17,AVAX,0.474,strongest +107% / 21d
+2023-11-18,AVAX,0.478,strongest +100% / 21d
+2023-11-19,AVAX,0.477,strongest +101% / 21d
+2023-11-20,AVAX,0.477,strongest +82% / 21d
+2023-11-21,AVAX,0.453,strongest +68% / 21d
+2023-11-22,AVAX,0.434,strongest +70% / 21d
+2023-11-23,AVAX,0.429,strongest +74% / 21d
+2023-11-24,AVAX,0.431,strongest +72% / 21d
+2023-11-25,AVAX,0.431,strongest +75% / 21d
+2023-11-26,AVAX,0.431,strongest +71% / 21d
+2023-11-27,AVAX,0.435,strongest +56% / 21d
+2023-11-28,AVAX,0.431,strongest +62% / 21d
+2023-11-29,AVAX,0.431,strongest +63% / 21d
+2023-11-30,AVAX,0.431,strongest +65% / 21d
+2023-12-01,AVAX,0.433,strongest +48% / 21d
+2023-12-02,AVAX,0.438,strongest +32% / 21d
+2023-12-03,NEAR,0.547,strongest +16% / 21d
+2023-12-04,AVAX,0.44,strongest +41% / 21d
+2023-12-05,NEAR,0.537,strongest +47% / 21d
+2023-12-06,NEAR,0.546,strongest +34% / 21d
+2023-12-07,NEAR,0.552,strongest +32% / 21d
+2023-12-08,ADA,0.988,strongest +49% / 21d
+2023-12-09,ADA,0.67,strongest +54% / 21d
+2023-12-10,AVAX,0.415,strongest +63% / 21d
+2023-12-11,AVAX,0.408,strongest +83% / 21d
+2023-12-12,AVAX,0.422,strongest +97% / 21d
+2023-12-13,AVAX,0.433,strongest +88% / 21d
+2023-12-14,AVAX,0.487,strongest +90% / 21d
+2023-12-15,AVAX,0.488,strongest +90% / 21d
+2023-12-16,AVAX,0.579,strongest +97% / 21d
+2023-12-17,AVAX,0.576,strongest +93% / 21d
+2023-12-18,AVAX,0.565,strongest +102% / 21d
+2023-12-19,AVAX,0.566,strongest +92% / 21d
+2023-12-20,AVAX,0.557,strongest +106% / 21d
+2023-12-21,AVAX,0.581,strongest +115% / 21d
+2023-12-22,AVAX,0.629,strongest +107% / 21d
+2023-12-23,AVAX,0.638,strongest +116% / 21d
+2023-12-24,AVAX,0.639,strongest +117% / 21d
+2023-12-25,AVAX,0.635,strongest +112% / 21d
+2023-12-26,NEAR,0.424,strongest +91% / 21d
+2023-12-27,NEAR,0.428,strongest +79% / 21d
+2023-12-28,NEAR,0.423,strongest +66% / 21d
+2023-12-29,NEAR,0.408,strongest +52% / 21d
+2023-12-30,NEAR,0.406,strongest +52% / 21d
+2023-12-31,NEAR,0.406,strongest +45% / 21d
+2024-01-01,NEAR,0.405,strongest +69% / 21d
+2024-01-02,NEAR,0.407,strongest +70% / 21d
+2024-01-03,NEAR,0.408,strongest +62% / 21d
+2024-01-04,NEAR,0.408,strongest +68% / 21d
+2024-01-05,NEAR,0.409,strongest +62% / 21d
+2024-01-06,NEAR,0.395,strongest +45% / 21d
+2024-01-07,NEAR,0.394,strongest +42% / 21d
+2024-01-08,NEAR,0.386,strongest +49% / 21d
+2024-01-09,SOL,0.494,strongest +36% / 21d
+2024-01-10,ETC,0.796,strongest +31% / 21d
+2024-01-11,ETC,0.549,strongest +43% / 21d
+2024-01-12,ETC,0.518,strongest +32% / 21d
+2024-01-13,ETC,0.515,strongest +33% / 21d
+2024-01-14,ETC,0.513,strongest +27% / 21d
+2024-01-15,ETC,0.504,strongest +25% / 21d
+2024-01-16,ETC,0.506,strongest +31% / 21d
+2024-01-17,ETC,0.511,strongest +15% / 21d
+2024-01-18,CASH,0.0,BTC below 150d -> cash
+2024-01-19,CASH,0.0,BTC below 150d -> cash
+2024-01-20,CASH,0.0,BTC below 150d -> cash
+2024-01-21,CASH,0.0,BTC below 150d -> cash
+2024-01-22,CASH,0.0,BTC below 150d -> cash
+2024-01-23,CASH,0.0,BTC below 150d -> cash
+2024-01-24,CASH,0.0,BTC below 150d -> cash
+2024-01-25,CASH,0.0,BTC below 150d -> cash
+2024-01-26,CASH,0.0,BTC below 150d -> cash
+2024-01-27,CASH,0.0,BTC below 150d -> cash
+2024-01-28,CASH,0.0,BTC below 150d -> cash
+2024-01-29,ETC,0.508,strongest +22% / 21d
+2024-01-30,ETC,0.503,strongest +19% / 21d
+2024-01-31,CASH,0.0,BTC below 150d -> cash
+2024-02-01,LINK,0.714,strongest +14% / 21d
+2024-02-02,LINK,0.649,strongest +26% / 21d
+2024-02-03,LINK,0.673,strongest +23% / 21d
+2024-02-04,CASH,0.0,BTC below 150d -> cash
+2024-02-05,CASH,0.0,BTC below 150d -> cash
+2024-02-06,LINK,0.687,strongest +20% / 21d
+2024-02-07,LINK,0.675,strongest +19% / 21d
+2024-02-08,LINK,0.697,strongest +24% / 21d
+2024-02-09,AVAX,0.689,strongest +16% / 21d
+2024-02-10,AVAX,0.735,strongest +22% / 21d
+2024-02-11,LINK,0.746,strongest +31% / 21d
+2024-02-12,LINK,0.765,strongest +40% / 21d
+2024-02-13,LINK,0.765,strongest +39% / 21d
+2024-02-14,LINK,0.755,strongest +42% / 21d
+2024-02-15,LINK,0.756,strongest +45% / 21d
+2024-02-16,LINK,0.752,strongest +38% / 21d
+2024-02-17,LINK,0.75,strongest +40% / 21d
+2024-02-18,LINK,0.8,strongest +39% / 21d
+2024-02-19,FIL,1.0,strongest +39% / 21d
+2024-02-20,FIL,0.721,strongest +50% / 21d
+2024-02-21,FIL,0.726,strongest +46% / 21d
+2024-02-22,FIL,0.724,strongest +62% / 21d
+2024-02-23,UNI,1.0,strongest +86% / 21d
+2024-02-24,UNI,0.306,strongest +85% / 21d
+2024-02-25,UNI,0.307,strongest +87% / 21d
+2024-02-26,UNI,0.306,strongest +77% / 21d
+2024-02-27,UNI,0.304,strongest +73% / 21d
+2024-02-28,UNI,0.304,strongest +71% / 21d
+2024-02-29,UNI,0.304,strongest +76% / 21d
+2024-03-01,UNI,0.304,strongest +74% / 21d
+2024-03-02,BCH,0.98,strongest +103% / 21d
+2024-03-03,FIL,0.617,strongest +98% / 21d
+2024-03-04,DOGE,0.594,strongest +121% / 21d
+2024-03-05,UNI,0.303,strongest +97% / 21d
+2024-03-06,UNI,0.304,strongest +124% / 21d
+2024-03-07,UNI,0.296,strongest +98% / 21d
+2024-03-08,FIL,0.487,strongest +98% / 21d
+2024-03-09,DOGE,0.453,strongest +114% / 21d
+2024-03-10,DOGE,0.449,strongest +100% / 21d
+2024-03-11,DOGE,0.44,strongest +104% / 21d
+2024-03-12,NEAR,0.353,strongest +138% / 21d
+2024-03-13,NEAR,0.331,strongest +140% / 21d
+2024-03-14,NEAR,0.329,strongest +173% / 21d
+2024-03-15,NEAR,0.327,strongest +122% / 21d
+2024-03-16,SOL,0.753,strongest +75% / 21d
+2024-03-17,NEAR,0.298,strongest +122% / 21d
+2024-03-18,SOL,0.722,strongest +78% / 21d
+2024-03-19,NEAR,0.272,strongest +61% / 21d
+2024-03-20,NEAR,0.267,strongest +77% / 21d
+2024-03-21,NEAR,0.266,strongest +66% / 21d
+2024-03-22,NEAR,0.264,strongest +64% / 21d
+2024-03-23,NEAR,0.266,strongest +47% / 21d
+2024-03-24,NEAR,0.266,strongest +58% / 21d
+2024-03-25,NEAR,0.266,strongest +72% / 21d
+2024-03-26,NEAR,0.27,strongest +81% / 21d
+2024-03-27,SOL,0.554,strongest +42% / 21d
+2024-03-28,DOGE,0.345,strongest +40% / 21d
+2024-03-29,BCH,0.259,strongest +42% / 21d
+2024-03-30,BCH,0.258,strongest +39% / 21d
+2024-03-31,BCH,0.256,strongest +61% / 21d
+2024-04-01,BCH,0.253,strongest +45% / 21d
+2024-04-02,BCH,0.466,strongest +47% / 21d
+2024-04-03,BCH,0.475,strongest +34% / 21d
+2024-04-04,BCH,0.462,strongest +51% / 21d
+2024-04-05,BCH,0.494,strongest +58% / 21d
+2024-04-06,BCH,0.492,strongest +79% / 21d
+2024-04-07,BCH,0.49,strongest +70% / 21d
+2024-04-08,BCH,0.489,strongest +70% / 21d
+2024-04-09,BCH,0.489,strongest +87% / 21d
+2024-04-10,BCH,0.49,strongest +53% / 21d
+2024-04-11,BCH,0.481,strongest +48% / 21d
+2024-04-12,BCH,0.483,strongest +23% / 21d
+2024-04-13,BCH,0.447,strongest +5% / 21d
+2024-04-14,BCH,0.43,strongest +8% / 21d
+2024-04-15,CASH,0.0,BTC below 150d -> cash
+2024-04-16,CASH,0.0,BTC below 150d -> cash
+2024-04-17,CASH,0.0,BTC below 150d -> cash
+2024-04-18,CASH,0.0,BTC below 150d -> cash
+2024-04-19,CASH,0.0,BTC below 150d -> cash
+2024-04-20,CASH,0.0,BTC below 150d -> cash
+2024-04-21,CASH,0.0,BTC below 150d -> cash
+2024-04-22,BNB,1.0,strongest +5% / 21d
+2024-04-23,NEAR,0.487,strongest +11% / 21d
+2024-04-24,CASH,0.0,BTC below 150d -> cash
+2024-04-25,CASH,0.0,BTC below 150d -> cash
+2024-04-26,CASH,0.0,BTC below 150d -> cash
+2024-04-27,CASH,0.0,BTC below 150d -> cash
+2024-04-28,CASH,0.0,BTC below 150d -> cash
+2024-04-29,CASH,0.0,BTC below 150d -> cash
+2024-04-30,CASH,0.0,BTC below 150d -> cash
+2024-05-01,CASH,0.0,BTC below 150d -> cash
+2024-05-02,CASH,0.0,BTC below 150d -> cash
+2024-05-03,CASH,0.0,BTC below 150d -> cash
+2024-05-04,CASH,0.0,BTC below 150d -> cash
+2024-05-05,CASH,0.0,BTC below 150d -> cash
+2024-05-06,CASH,0.0,BTC below 150d -> cash
+2024-05-07,CASH,0.0,BTC below 150d -> cash
+2024-05-08,CASH,0.0,BTC below 150d -> cash
+2024-05-09,CASH,0.0,BTC below 150d -> cash
+2024-05-10,CASH,0.0,BTC below 150d -> cash
+2024-05-11,CASH,0.0,BTC below 150d -> cash
+2024-05-12,CASH,0.0,BTC below 150d -> cash
+2024-05-13,CASH,0.0,BTC below 150d -> cash
+2024-05-14,CASH,0.0,BTC below 150d -> cash
+2024-05-15,NEAR,0.552,strongest +17% / 21d
+2024-05-16,CASH,0.0,BTC below 150d -> cash
+2024-05-17,SOL,0.698,strongest +22% / 21d
+2024-05-18,SOL,0.689,strongest +22% / 21d
+2024-05-19,SOL,0.718,strongest +23% / 21d
+2024-05-20,SOL,0.715,strongest +36% / 21d
+2024-05-21,SOL,0.682,strongest +41% / 21d
+2024-05-22,UNI,0.579,strongest +32% / 21d
+2024-05-23,SOL,0.682,strongest +28% / 21d
+2024-05-24,UNI,0.585,strongest +35% / 21d
+2024-05-25,UNI,0.547,strongest +51% / 21d
+2024-05-26,UNI,0.523,strongest +47% / 21d
+2024-05-27,UNI,0.525,strongest +48% / 21d
+2024-05-28,UNI,0.525,strongest +50% / 21d
+2024-05-29,UNI,0.527,strongest +43% / 21d
+2024-05-30,UNI,0.517,strongest +44% / 21d
+2024-05-31,UNI,0.541,strongest +40% / 21d
+2024-06-01,UNI,0.521,strongest +41% / 21d
+2024-06-02,LINK,0.817,strongest +34% / 21d
+2024-06-03,UNI,0.519,strongest +36% / 21d
+2024-06-04,UNI,0.52,strongest +69% / 21d
+2024-06-05,UNI,0.446,strongest +52% / 21d
+2024-06-06,UNI,0.445,strongest +46% / 21d
+2024-06-07,UNI,0.44,strongest +31% / 21d
+2024-06-08,UNI,0.429,strongest +28% / 21d
+2024-06-09,UNI,0.429,strongest +29% / 21d
+2024-06-10,UNI,0.433,strongest +11% / 21d
+2024-06-11,CASH,0.0,no coin trending up -> cash
+2024-06-12,UNI,0.405,strongest +8% / 21d
+2024-06-13,UNI,0.391,strongest +12% / 21d
+2024-06-14,UNI,0.394,strongest +2% / 21d
+2024-06-15,UNI,0.399,strongest +2% / 21d
+2024-06-16,UNI,0.391,strongest +7% / 21d
+2024-06-17,TRX,1.0,strongest +4% / 21d
+2024-06-18,CASH,0.0,BTC below 150d -> cash
+2024-06-19,CASH,0.0,BTC below 150d -> cash
+2024-06-20,CASH,0.0,BTC below 150d -> cash
+2024-06-21,CASH,0.0,BTC below 150d -> cash
+2024-06-22,CASH,0.0,BTC below 150d -> cash
+2024-06-23,CASH,0.0,BTC below 150d -> cash
+2024-06-24,CASH,0.0,BTC below 150d -> cash
+2024-06-25,CASH,0.0,BTC below 150d -> cash
+2024-06-26,CASH,0.0,BTC below 150d -> cash
+2024-06-27,CASH,0.0,BTC below 150d -> cash
+2024-06-28,CASH,0.0,BTC below 150d -> cash
+2024-06-29,CASH,0.0,BTC below 150d -> cash
+2024-06-30,CASH,0.0,BTC below 150d -> cash
+2024-07-01,CASH,0.0,BTC below 150d -> cash
+2024-07-02,CASH,0.0,BTC below 150d -> cash
+2024-07-03,CASH,0.0,BTC below 150d -> cash
+2024-07-04,CASH,0.0,BTC below 150d -> cash
+2024-07-05,CASH,0.0,BTC below 150d -> cash
+2024-07-06,CASH,0.0,BTC below 150d -> cash
+2024-07-07,CASH,0.0,BTC below 150d -> cash
+2024-07-08,CASH,0.0,BTC below 150d -> cash
+2024-07-09,CASH,0.0,BTC below 150d -> cash
+2024-07-10,CASH,0.0,BTC below 150d -> cash
+2024-07-11,CASH,0.0,BTC below 150d -> cash
+2024-07-12,CASH,0.0,BTC below 150d -> cash
+2024-07-13,CASH,0.0,BTC below 150d -> cash
+2024-07-14,CASH,0.0,BTC below 150d -> cash
+2024-07-15,CASH,0.0,BTC below 150d -> cash
+2024-07-16,XRP,0.908,strongest +22% / 21d
+2024-07-17,CASH,0.0,BTC below 150d -> cash
+2024-07-18,CASH,0.0,BTC below 150d -> cash
+2024-07-19,NEAR,0.63,strongest +30% / 21d
+2024-07-20,NEAR,0.623,strongest +27% / 21d
+2024-07-21,SOL,0.648,strongest +26% / 21d
+2024-07-22,XRP,0.73,strongest +27% / 21d
+2024-07-23,XRP,0.731,strongest +23% / 21d
+2024-07-24,XRP,0.73,strongest +32% / 21d
+2024-07-25,XRP,0.729,strongest +39% / 21d
+2024-07-26,XRP,0.719,strongest +42% / 21d
+2024-07-27,XRP,0.722,strongest +33% / 21d
+2024-07-28,XRP,0.719,strongest +43% / 21d
+2024-07-29,XRP,0.721,strongest +39% / 21d
+2024-07-30,XRP,0.721,strongest +44% / 21d
+2024-07-31,XRP,0.713,strongest +42% / 21d
+2024-08-01,XRP,0.712,strongest +33% / 21d
+2024-08-02,CASH,0.0,BTC below 150d -> cash
+2024-08-03,CASH,0.0,BTC below 150d -> cash
+2024-08-04,CASH,0.0,BTC below 150d -> cash
+2024-08-05,CASH,0.0,BTC below 150d -> cash
+2024-08-06,CASH,0.0,BTC below 150d -> cash
+2024-08-07,CASH,0.0,BTC below 150d -> cash
+2024-08-08,CASH,0.0,BTC below 150d -> cash
+2024-08-09,CASH,0.0,BTC below 150d -> cash
+2024-08-10,CASH,0.0,BTC below 150d -> cash
+2024-08-11,CASH,0.0,BTC below 150d -> cash
+2024-08-12,CASH,0.0,BTC below 150d -> cash
+2024-08-13,CASH,0.0,BTC below 150d -> cash
+2024-08-14,CASH,0.0,BTC below 150d -> cash
+2024-08-15,CASH,0.0,BTC below 150d -> cash
+2024-08-16,CASH,0.0,BTC below 150d -> cash
+2024-08-17,CASH,0.0,BTC below 150d -> cash
+2024-08-18,CASH,0.0,BTC below 150d -> cash
+2024-08-19,CASH,0.0,BTC below 150d -> cash
+2024-08-20,CASH,0.0,BTC below 150d -> cash
+2024-08-21,CASH,0.0,BTC below 150d -> cash
+2024-08-22,CASH,0.0,BTC below 150d -> cash
+2024-08-23,AAVE,0.623,strongest +30% / 21d
+2024-08-24,AAVE,0.634,strongest +30% / 21d
+2024-08-25,AAVE,0.62,strongest +39% / 21d
+2024-08-26,NEAR,0.545,strongest +36% / 21d
+2024-08-27,CASH,0.0,BTC below 150d -> cash
+2024-08-28,CASH,0.0,BTC below 150d -> cash
+2024-08-29,CASH,0.0,BTC below 150d -> cash
+2024-08-30,CASH,0.0,BTC below 150d -> cash
+2024-08-31,CASH,0.0,BTC below 150d -> cash
+2024-09-01,CASH,0.0,BTC below 150d -> cash
+2024-09-02,CASH,0.0,BTC below 150d -> cash
+2024-09-03,CASH,0.0,BTC below 150d -> cash
+2024-09-04,CASH,0.0,BTC below 150d -> cash
+2024-09-05,CASH,0.0,BTC below 150d -> cash
+2024-09-06,CASH,0.0,BTC below 150d -> cash
+2024-09-07,CASH,0.0,BTC below 150d -> cash
+2024-09-08,CASH,0.0,BTC below 150d -> cash
+2024-09-09,CASH,0.0,BTC below 150d -> cash
+2024-09-10,CASH,0.0,BTC below 150d -> cash
+2024-09-11,CASH,0.0,BTC below 150d -> cash
+2024-09-12,CASH,0.0,BTC below 150d -> cash
+2024-09-13,CASH,0.0,BTC below 150d -> cash
+2024-09-14,CASH,0.0,BTC below 150d -> cash
+2024-09-15,CASH,0.0,BTC below 150d -> cash
+2024-09-16,CASH,0.0,BTC below 150d -> cash
+2024-09-17,CASH,0.0,BTC below 150d -> cash
+2024-09-18,UNI,0.693,strongest +17% / 21d
+2024-09-19,AAVE,0.51,strongest +22% / 21d
+2024-09-20,AVAX,0.754,strongest +19% / 21d
+2024-09-21,AVAX,0.766,strongest +22% / 21d
+2024-09-22,AAVE,0.54,strongest +34% / 21d
+2024-09-23,NEAR,0.763,strongest +30% / 21d
+2024-09-24,NEAR,0.648,strongest +43% / 21d
+2024-09-25,NEAR,0.648,strongest +32% / 21d
+2024-09-26,NEAR,0.644,strongest +49% / 21d
+2024-09-27,NEAR,0.636,strongest +54% / 21d
+2024-09-28,NEAR,0.644,strongest +52% / 21d
+2024-09-29,NEAR,0.651,strongest +47% / 21d
+2024-09-30,NEAR,0.655,strongest +32% / 21d
+2024-10-01,NEAR,0.647,strongest +20% / 21d
+2024-10-02,NEAR,0.621,strongest +17% / 21d
+2024-10-03,NEAR,0.614,strongest +9% / 21d
+2024-10-04,NEAR,0.636,strongest +13% / 21d
+2024-10-05,NEAR,0.637,strongest +14% / 21d
+2024-10-06,NEAR,0.649,strongest +23% / 21d
+2024-10-07,NEAR,0.661,strongest +30% / 21d
+2024-10-08,NEAR,0.663,strongest +18% / 21d
+2024-10-09,NEAR,0.655,strongest +8% / 21d
+2024-10-10,CASH,0.0,BTC below 150d -> cash
+2024-10-11,UNI,0.852,strongest +16% / 21d
+2024-10-12,UNI,0.839,strongest +18% / 21d
+2024-10-13,UNI,0.834,strongest +16% / 21d
+2024-10-14,UNI,0.802,strongest +19% / 21d
+2024-10-15,UNI,0.794,strongest +13% / 21d
+2024-10-16,DOGE,0.891,strongest +16% / 21d
+2024-10-17,DOGE,0.86,strongest +10% / 21d
+2024-10-18,DOGE,0.855,strongest +11% / 21d
+2024-10-19,DOGE,0.833,strongest +12% / 21d
+2024-10-20,DOGE,0.818,strongest +14% / 21d
+2024-10-21,DOGE,0.813,strongest +26% / 21d
+2024-10-22,DOGE,0.823,strongest +31% / 21d
+2024-10-23,DOGE,0.827,strongest +34% / 21d
+2024-10-24,DOGE,0.827,strongest +35% / 21d
+2024-10-25,DOGE,0.827,strongest +20% / 21d
+2024-10-26,DOGE,0.772,strongest +26% / 21d
+2024-10-27,DOGE,0.82,strongest +29% / 21d
+2024-10-28,DOGE,0.816,strongest +49% / 21d
+2024-10-29,DOGE,0.724,strongest +64% / 21d
+2024-10-30,DOGE,0.695,strongest +56% / 21d
+2024-10-31,DOGE,0.732,strongest +53% / 21d
+2024-11-01,DOGE,0.756,strongest +44% / 21d
+2024-11-02,DOGE,0.759,strongest +43% / 21d
+2024-11-03,DOGE,0.758,strongest +36% / 21d
+2024-11-04,DOGE,0.733,strongest +36% / 21d
+2024-11-05,DOGE,0.726,strongest +45% / 21d
+2024-11-06,DOGE,0.704,strongest +56% / 21d
+2024-11-07,DOGE,0.619,strongest +49% / 21d
+2024-11-08,DOGE,0.618,strongest +47% / 21d
+2024-11-09,DOGE,0.616,strongest +52% / 21d
+2024-11-10,DOGE,0.609,strongest +96% / 21d
+2024-11-11,DOGE,0.461,strongest +145% / 21d
+2024-11-12,DOGE,0.393,strongest +172% / 21d
+2024-11-13,DOGE,0.393,strongest +185% / 21d
+2024-11-14,DOGE,0.393,strongest +156% / 21d
+2024-11-15,DOGE,0.377,strongest +190% / 21d
+2024-11-16,DOGE,0.377,strongest +165% / 21d
+2024-11-17,DOGE,0.371,strongest +155% / 21d
+2024-11-18,XLM,0.299,strongest +146% / 21d
+2024-11-19,XLM,0.289,strongest +140% / 21d
+2024-11-20,XLM,0.289,strongest +161% / 21d
+2024-11-21,XLM,0.29,strongest +184% / 21d
+2024-11-22,XLM,0.291,strongest +265% / 21d
+2024-11-23,XLM,0.268,strongest +464% / 21d
+2024-11-24,XLM,0.214,strongest +492% / 21d
+2024-11-25,XLM,0.215,strongest +429% / 21d
+2024-11-26,XLM,0.211,strongest +370% / 21d
+2024-11-27,XLM,0.208,strongest +398% / 21d
+2024-11-28,XLM,0.208,strongest +389% / 21d
+2024-11-29,XLM,0.208,strongest +442% / 21d
+2024-11-30,XLM,0.209,strongest +413% / 21d
+2024-12-01,XLM,0.209,strongest +418% / 21d
+2024-12-02,XLM,0.21,strongest +370% / 21d
+2024-12-03,XLM,0.209,strongest +277% / 21d
+2024-12-04,XLM,0.207,strongest +294% / 21d
+2024-12-05,XLM,0.206,strongest +259% / 21d
+2024-12-06,XLM,0.205,strongest +240% / 21d
+2024-12-07,XRP,0.359,strongest +133% / 21d
+2024-12-08,XLM,0.205,strongest +151% / 21d
+2024-12-09,XRP,0.36,strongest +98% / 21d
+2024-12-10,XRP,0.331,strongest +115% / 21d
+2024-12-11,XRP,0.331,strongest +117% / 21d
+2024-12-12,AAVE,0.491,strongest +117% / 21d
+2024-12-13,AAVE,0.442,strongest +117% / 21d
+2024-12-14,AAVE,0.448,strongest +109% / 21d
+2024-12-15,AAVE,0.464,strongest +115% / 21d
+2024-12-16,AAVE,0.464,strongest +109% / 21d
+2024-12-17,AAVE,0.464,strongest +99% / 21d
+2024-12-18,AAVE,0.462,strongest +61% / 21d
+2024-12-19,AAVE,0.451,strongest +57% / 21d
+2024-12-20,AAVE,0.445,strongest +65% / 21d
+2024-12-21,AAVE,0.449,strongest +41% / 21d
+2024-12-22,AAVE,0.434,strongest +52% / 21d
+2024-12-23,AAVE,0.431,strongest +63% / 21d
+2024-12-24,AAVE,0.394,strongest +56% / 21d
+2024-12-25,AAVE,0.393,strongest +44% / 21d
+2024-12-26,AAVE,0.393,strongest +36% / 21d
+2024-12-27,AAVE,0.38,strongest +15% / 21d
+2024-12-28,AAVE,0.396,strongest +25% / 21d
+2024-12-29,AAVE,0.395,strongest +18% / 21d
+2024-12-30,AAVE,0.389,strongest +24% / 21d
+2024-12-31,AAVE,0.388,strongest +12% / 21d
+2025-01-01,AAVE,0.386,strongest +6% / 21d
+2025-01-02,XRP,0.566,strongest +3% / 21d
+2025-01-03,XLM,0.431,strongest +2% / 21d
+2025-01-04,XLM,0.43,strongest +6% / 21d
+2025-01-05,XLM,0.432,strongest +2% / 21d
+2025-01-06,XLM,0.435,strongest +7% / 21d
+2025-01-07,CASH,0.0,no coin trending up -> cash
+2025-01-08,CASH,0.0,BTC below 150d -> cash
+2025-01-09,CASH,0.0,BTC below 150d -> cash
+2025-01-10,CASH,0.0,BTC below 150d -> cash
+2025-01-11,CASH,0.0,BTC below 150d -> cash
+2025-01-12,CASH,0.0,BTC below 150d -> cash
+2025-01-13,CASH,0.0,BTC below 150d -> cash
+2025-01-14,CASH,0.0,BTC below 150d -> cash
+2025-01-15,XRP,0.694,strongest +37% / 21d
+2025-01-16,XRP,0.568,strongest +51% / 21d
+2025-01-17,XRP,0.568,strongest +53% / 21d
+2025-01-18,XRP,0.612,strongest +50% / 21d
+2025-01-19,XRP,0.619,strongest +41% / 21d
+2025-01-20,XRP,0.575,strongest +51% / 21d
+2025-01-21,XRP,0.573,strongest +52% / 21d
+2025-01-22,XRP,0.576,strongest +36% / 21d
+2025-01-23,XRP,0.576,strongest +30% / 21d
+2025-01-24,XRP,0.573,strongest +26% / 21d
+2025-01-25,XRP,0.574,strongest +28% / 21d
+2025-01-26,XRP,0.593,strongest +26% / 21d
+2025-01-27,XRP,0.588,strongest +26% / 21d
+2025-01-28,XRP,0.588,strongest +35% / 21d
+2025-01-29,XRP,0.598,strongest +29% / 21d
+2025-01-30,XRP,0.602,strongest +38% / 21d
+2025-01-31,XRP,0.601,strongest +30% / 21d
+2025-02-01,LINK,0.701,strongest +14% / 21d
+2025-02-02,CASH,0.0,BTC below 150d -> cash
+2025-02-03,SOL,0.584,strongest +18% / 21d
+2025-02-04,CASH,0.0,BTC below 150d -> cash
+2025-02-05,CASH,0.0,BTC below 150d -> cash
+2025-02-06,CASH,0.0,BTC below 150d -> cash
+2025-02-07,CASH,0.0,BTC below 150d -> cash
+2025-02-08,CASH,0.0,BTC below 150d -> cash
+2025-02-09,CASH,0.0,BTC below 150d -> cash
+2025-02-10,CASH,0.0,BTC below 150d -> cash
+2025-02-11,CASH,0.0,BTC below 150d -> cash
+2025-02-12,CASH,0.0,BTC below 150d -> cash
+2025-02-13,CASH,0.0,BTC below 150d -> cash
+2025-02-14,CASH,0.0,BTC below 150d -> cash
+2025-02-15,CASH,0.0,BTC below 150d -> cash
+2025-02-16,CASH,0.0,BTC below 150d -> cash
+2025-02-17,CASH,0.0,BTC below 150d -> cash
+2025-02-18,CASH,0.0,BTC below 150d -> cash
+2025-02-19,CASH,0.0,BTC below 150d -> cash
+2025-02-20,CASH,0.0,BTC below 150d -> cash
+2025-02-21,CASH,0.0,BTC below 150d -> cash
+2025-02-22,CASH,0.0,BTC below 150d -> cash
+2025-02-23,CASH,0.0,BTC below 150d -> cash
+2025-02-24,CASH,0.0,BTC below 150d -> cash
+2025-02-25,CASH,0.0,BTC below 150d -> cash
+2025-02-26,CASH,0.0,BTC below 150d -> cash
+2025-02-27,CASH,0.0,BTC below 150d -> cash
+2025-02-28,CASH,0.0,BTC below 150d -> cash
+2025-03-01,CASH,0.0,BTC below 150d -> cash
+2025-03-02,CASH,0.0,BTC below 150d -> cash
+2025-03-03,CASH,0.0,BTC below 150d -> cash
+2025-03-04,CASH,0.0,BTC below 150d -> cash
+2025-03-05,CASH,0.0,BTC below 150d -> cash
+2025-03-06,CASH,0.0,BTC below 150d -> cash
+2025-03-07,CASH,0.0,BTC below 150d -> cash
+2025-03-08,CASH,0.0,BTC below 150d -> cash
+2025-03-09,CASH,0.0,BTC below 150d -> cash
+2025-03-10,CASH,0.0,BTC below 150d -> cash
+2025-03-11,CASH,0.0,BTC below 150d -> cash
+2025-03-12,CASH,0.0,BTC below 150d -> cash
+2025-03-13,CASH,0.0,BTC below 150d -> cash
+2025-03-14,CASH,0.0,BTC below 150d -> cash
+2025-03-15,CASH,0.0,BTC below 150d -> cash
+2025-03-16,CASH,0.0,BTC below 150d -> cash
+2025-03-17,CASH,0.0,BTC below 150d -> cash
+2025-03-18,CASH,0.0,BTC below 150d -> cash
+2025-03-19,CASH,0.0,BTC below 150d -> cash
+2025-03-20,CASH,0.0,BTC below 150d -> cash
+2025-03-21,CASH,0.0,BTC below 150d -> cash
+2025-03-22,CASH,0.0,BTC below 150d -> cash
+2025-03-23,CASH,0.0,BTC below 150d -> cash
+2025-03-24,CASH,0.0,BTC below 150d -> cash
+2025-03-25,CASH,0.0,BTC below 150d -> cash
+2025-03-26,CASH,0.0,BTC below 150d -> cash
+2025-03-27,CASH,0.0,BTC below 150d -> cash
+2025-03-28,CASH,0.0,BTC below 150d -> cash
+2025-03-29,CASH,0.0,BTC below 150d -> cash
+2025-03-30,CASH,0.0,BTC below 150d -> cash
+2025-03-31,CASH,0.0,BTC below 150d -> cash
+2025-04-01,CASH,0.0,BTC below 150d -> cash
+2025-04-02,CASH,0.0,BTC below 150d -> cash
+2025-04-03,CASH,0.0,BTC below 150d -> cash
+2025-04-04,CASH,0.0,BTC below 150d -> cash
+2025-04-05,CASH,0.0,BTC below 150d -> cash
+2025-04-06,CASH,0.0,BTC below 150d -> cash
+2025-04-07,CASH,0.0,BTC below 150d -> cash
+2025-04-08,CASH,0.0,BTC below 150d -> cash
+2025-04-09,CASH,0.0,BTC below 150d -> cash
+2025-04-10,CASH,0.0,BTC below 150d -> cash
+2025-04-11,CASH,0.0,BTC below 150d -> cash
+2025-04-12,CASH,0.0,BTC below 150d -> cash
+2025-04-13,CASH,0.0,BTC below 150d -> cash
+2025-04-14,CASH,0.0,BTC below 150d -> cash
+2025-04-15,CASH,0.0,BTC below 150d -> cash
+2025-04-16,CASH,0.0,BTC below 150d -> cash
+2025-04-17,CASH,0.0,BTC below 150d -> cash
+2025-04-18,CASH,0.0,BTC below 150d -> cash
+2025-04-19,CASH,0.0,BTC below 150d -> cash
+2025-04-20,CASH,0.0,BTC below 150d -> cash
+2025-04-21,BCH,0.706,strongest +14% / 21d
+2025-04-22,BCH,0.703,strongest +18% / 21d
+2025-04-23,SOL,0.591,strongest +29% / 21d
+2025-04-24,SOL,0.603,strongest +30% / 21d
+2025-04-25,BCH,0.691,strongest +24% / 21d
+2025-04-26,AVAX,0.589,strongest +25% / 21d
+2025-04-27,SOL,0.611,strongest +40% / 21d
+2025-04-28,SOL,0.631,strongest +38% / 21d
+2025-04-29,SOL,0.639,strongest +39% / 21d
+2025-04-30,SOL,0.638,strongest +24% / 21d
+2025-05-01,SOL,0.638,strongest +34% / 21d
+2025-05-02,AAVE,0.539,strongest +28% / 21d
+2025-05-03,AAVE,0.568,strongest +20% / 21d
+2025-05-04,AAVE,0.568,strongest +23% / 21d
+2025-05-05,AAVE,0.561,strongest +29% / 21d
+2025-05-06,AAVE,0.559,strongest +33% / 21d
+2025-05-07,AAVE,0.664,strongest +28% / 21d
+2025-05-08,AAVE,0.655,strongest +48% / 21d
+2025-05-09,AAVE,0.544,strongest +53% / 21d
+2025-05-10,AAVE,0.594,strongest +61% / 21d
+2025-05-11,ETH,0.631,strongest +58% / 21d
+2025-05-12,ETH,0.623,strongest +58% / 21d
+2025-05-13,ETH,0.626,strongest +53% / 21d
+2025-05-14,ETH,0.62,strongest +45% / 21d
+2025-05-15,ETH,0.612,strongest +44% / 21d
+2025-05-16,ETH,0.612,strongest +42% / 21d
+2025-05-17,ETH,0.612,strongest +36% / 21d
+2025-05-18,ETH,0.606,strongest +39% / 21d
+2025-05-19,AAVE,0.62,strongest +49% / 21d
+2025-05-20,AAVE,0.611,strongest +57% / 21d
+2025-05-21,AAVE,0.611,strongest +51% / 21d
+2025-05-22,AAVE,0.595,strongest +49% / 21d
+2025-05-23,AAVE,0.624,strongest +47% / 21d
+2025-05-24,AAVE,0.632,strongest +47% / 21d
+2025-05-25,AAVE,0.633,strongest +57% / 21d
+2025-05-26,AAVE,0.635,strongest +51% / 21d
+2025-05-27,AAVE,0.635,strongest +53% / 21d
+2025-05-28,AAVE,0.648,strongest +54% / 21d
+2025-05-29,AAVE,0.642,strongest +21% / 21d
+2025-05-30,AAVE,0.621,strongest +19% / 21d
+2025-05-31,AAVE,0.622,strongest +8% / 21d
+2025-06-01,AAVE,0.625,strongest +11% / 21d
+2025-06-02,AAVE,0.624,strongest +16% / 21d
+2025-06-03,AAVE,0.619,strongest +13% / 21d
+2025-06-04,AAVE,0.63,strongest +15% / 21d
+2025-06-05,AAVE,0.629,strongest +8% / 21d
+2025-06-06,AAVE,0.591,strongest +9% / 21d
+2025-06-07,AAVE,0.597,strongest +16% / 21d
+2025-06-08,AAVE,0.795,strongest +9% / 21d
+2025-06-09,UNI,0.538,strongest +15% / 21d
+2025-06-10,UNI,0.641,strongest +44% / 21d
+2025-06-11,UNI,0.467,strongest +31% / 21d
+2025-06-12,UNI,0.459,strongest +16% / 21d
+2025-06-13,UNI,0.447,strongest +30% / 21d
+2025-06-14,UNI,0.455,strongest +19% / 21d
+2025-06-15,UNI,0.454,strongest +17% / 21d
+2025-06-16,UNI,0.455,strongest +15% / 21d
+2025-06-17,UNI,0.461,strongest +18% / 21d
+2025-06-18,UNI,0.467,strongest +11% / 21d
+2025-06-19,BCH,0.95,strongest +21% / 21d
+2025-06-20,BCH,0.876,strongest +19% / 21d
+2025-06-21,CASH,0.0,BTC below 150d -> cash
+2025-06-22,CASH,0.0,BTC below 150d -> cash
+2025-06-23,BCH,0.956,strongest +15% / 21d
+2025-06-24,BCH,0.957,strongest +13% / 21d
+2025-06-25,BCH,0.949,strongest +21% / 21d
+2025-06-26,BCH,0.906,strongest +27% / 21d
+2025-06-27,BCH,0.906,strongest +28% / 21d
+2025-06-28,BCH,0.902,strongest +20% / 21d
+2025-06-29,BCH,0.911,strongest +23% / 21d
+2025-06-30,BCH,0.921,strongest +19% / 21d
+2025-07-01,BCH,0.937,strongest +14% / 21d
+2025-07-02,BCH,0.95,strongest +19% / 21d
+2025-07-03,BCH,0.949,strongest +17% / 21d
+2025-07-04,BCH,0.933,strongest +8% / 21d
+2025-07-05,BCH,0.919,strongest +14% / 21d
+2025-07-06,BCH,0.949,strongest +7% / 21d
+2025-07-07,BCH,0.954,strongest +7% / 21d
+2025-07-08,AAVE,0.64,strongest +10% / 21d
+2025-07-09,AAVE,0.638,strongest +16% / 21d
+2025-07-10,XLM,0.863,strongest +21% / 21d
+2025-07-11,XLM,0.84,strongest +49% / 21d
+2025-07-12,XLM,0.625,strongest +66% / 21d
+2025-07-13,XLM,0.608,strongest +106% / 21d
+2025-07-14,XLM,0.515,strongest +89% / 21d
+2025-07-15,XLM,0.516,strongest +82% / 21d
+2025-07-16,XLM,0.511,strongest +88% / 21d
+2025-07-17,XLM,0.51,strongest +113% / 21d
+2025-07-18,XLM,0.505,strongest +94% / 21d
+2025-07-19,XLM,0.484,strongest +93% / 21d
+2025-07-20,XLM,0.486,strongest +92% / 21d
+2025-07-21,XLM,0.491,strongest +99% / 21d
+2025-07-22,XLM,0.495,strongest +110% / 21d
+2025-07-23,XLM,0.502,strongest +80% / 21d
+2025-07-24,XLM,0.478,strongest +75% / 21d
+2025-07-25,XLM,0.477,strongest +82% / 21d
+2025-07-26,XLM,0.481,strongest +83% / 21d
+2025-07-27,XLM,0.487,strongest +77% / 21d
+2025-07-28,XLM,0.487,strongest +69% / 21d
+2025-07-29,XLM,0.475,strongest +62% / 21d
+2025-07-30,XLM,0.475,strongest +41% / 21d
+2025-07-31,XLM,0.472,strongest +32% / 21d
+2025-08-01,ETH,1.0,strongest +18% / 21d
+2025-08-02,ETH,1.0,strongest +15% / 21d
+2025-08-03,ETH,1.0,strongest +18% / 21d
+2025-08-04,LTC,0.974,strongest +27% / 21d
+2025-08-05,LTC,0.868,strongest +25% / 21d
+2025-08-06,LTC,0.866,strongest +22% / 21d
+2025-08-07,LTC,0.869,strongest +21% / 21d
+2025-08-08,LTC,0.865,strongest +22% / 21d
+2025-08-09,LINK,0.72,strongest +19% / 21d
+2025-08-10,LINK,0.69,strongest +14% / 21d
+2025-08-11,ETH,0.992,strongest +12% / 21d
+2025-08-12,ETH,0.991,strongest +23% / 21d
+2025-08-13,LINK,0.624,strongest +32% / 21d
+2025-08-14,LINK,0.624,strongest +25% / 21d
+2025-08-15,ETH,0.875,strongest +19% / 21d
+2025-08-16,LINK,0.596,strongest +23% / 21d
+2025-08-17,LINK,0.611,strongest +33% / 21d
+2025-08-18,LINK,0.56,strongest +42% / 21d
+2025-08-19,CASH,0.0,BTC below 150d -> cash
+2025-08-20,LINK,0.538,strongest +49% / 21d
+2025-08-21,CASH,0.0,BTC below 150d -> cash
+2025-08-22,LINK,0.495,strongest +67% / 21d
+2025-08-23,LINK,0.502,strongest +68% / 21d
+2025-08-24,CASH,0.0,BTC below 150d -> cash
+2025-08-25,CASH,0.0,BTC below 150d -> cash
+2025-08-26,CASH,0.0,BTC below 150d -> cash
+2025-08-27,CASH,0.0,BTC below 150d -> cash
+2025-08-28,CASH,0.0,BTC below 150d -> cash
+2025-08-29,CASH,0.0,BTC below 150d -> cash
+2025-08-30,CASH,0.0,BTC below 150d -> cash
+2025-08-31,CASH,0.0,BTC below 150d -> cash
+2025-09-01,CASH,0.0,BTC below 150d -> cash
+2025-09-02,CASH,0.0,BTC below 150d -> cash
+2025-09-03,CASH,0.0,BTC below 150d -> cash
+2025-09-04,CASH,0.0,BTC below 150d -> cash
+2025-09-05,CASH,0.0,BTC below 150d -> cash
+2025-09-06,CASH,0.0,BTC below 150d -> cash
+2025-09-07,CASH,0.0,BTC below 150d -> cash
+2025-09-08,CASH,0.0,BTC below 150d -> cash
+2025-09-09,CASH,0.0,BTC below 150d -> cash
+2025-09-10,CASH,0.0,BTC below 150d -> cash
+2025-09-11,AVAX,0.616,strongest +28% / 21d
+2025-09-12,SOL,0.722,strongest +21% / 21d
+2025-09-13,DOGE,0.662,strongest +22% / 21d
+2025-09-14,DOGE,0.7,strongest +20% / 21d
+2025-09-15,DOGE,0.687,strongest +28% / 21d
+2025-09-16,AVAX,0.664,strongest +24% / 21d
+2025-09-17,AVAX,0.667,strongest +30% / 21d
+2025-09-18,AVAX,0.676,strongest +41% / 21d
+2025-09-19,AVAX,0.657,strongest +43% / 21d
+2025-09-20,AVAX,0.647,strongest +39% / 21d
+2025-09-21,AVAX,0.651,strongest +41% / 21d
+2025-09-22,CASH,0.0,BTC below 150d -> cash
+2025-09-23,CASH,0.0,BTC below 150d -> cash
+2025-09-24,CASH,0.0,BTC below 150d -> cash
+2025-09-25,CASH,0.0,BTC below 150d -> cash
+2025-09-26,CASH,0.0,BTC below 150d -> cash
+2025-09-27,CASH,0.0,BTC below 150d -> cash
+2025-09-28,CASH,0.0,BTC below 150d -> cash
+2025-09-29,AVAX,0.691,strongest +20% / 21d
+2025-09-30,AVAX,0.691,strongest +16% / 21d
+2025-10-01,BNB,1.0,strongest +15% / 21d
+2025-10-02,BNB,1.0,strongest +21% / 21d
+2025-10-03,BNB,1.0,strongest +29% / 21d
+2025-10-04,BNB,1.0,strongest +23% / 21d
+2025-10-05,BNB,0.982,strongest +26% / 21d
+2025-10-06,BNB,0.982,strongest +33% / 21d
+2025-10-07,BNB,0.961,strongest +37% / 21d
+2025-10-08,BNB,0.92,strongest +32% / 21d
+2025-10-09,BNB,0.922,strongest +28% / 21d
+2025-10-10,CASH,0.0,BTC below 150d -> cash
+2025-10-11,CASH,0.0,BTC below 150d -> cash
+2025-10-12,BNB,0.727,strongest +24% / 21d
+2025-10-13,BNB,0.627,strongest +30% / 21d
+2025-10-14,CASH,0.0,BTC below 150d -> cash
+2025-10-15,CASH,0.0,BTC below 150d -> cash
+2025-10-16,CASH,0.0,BTC below 150d -> cash
+2025-10-17,CASH,0.0,BTC below 150d -> cash
+2025-10-18,CASH,0.0,BTC below 150d -> cash
+2025-10-19,CASH,0.0,BTC below 150d -> cash
+2025-10-20,CASH,0.0,BTC below 150d -> cash
+2025-10-21,CASH,0.0,BTC below 150d -> cash
+2025-10-22,CASH,0.0,BTC below 150d -> cash
+2025-10-23,CASH,0.0,BTC below 150d -> cash
+2025-10-24,CASH,0.0,BTC below 150d -> cash
+2025-10-25,CASH,0.0,BTC below 150d -> cash
+2025-10-26,CASH,0.0,no coin trending up -> cash
+2025-10-27,CASH,0.0,no coin trending up -> cash
+2025-10-28,CASH,0.0,BTC below 150d -> cash
+2025-10-29,CASH,0.0,BTC below 150d -> cash
+2025-10-30,CASH,0.0,BTC below 150d -> cash
+2025-10-31,CASH,0.0,BTC below 150d -> cash
+2025-11-01,CASH,0.0,BTC below 150d -> cash
+2025-11-02,CASH,0.0,BTC below 150d -> cash
+2025-11-03,CASH,0.0,BTC below 150d -> cash
+2025-11-04,CASH,0.0,BTC below 150d -> cash
+2025-11-05,CASH,0.0,BTC below 150d -> cash
+2025-11-06,CASH,0.0,BTC below 150d -> cash
+2025-11-07,CASH,0.0,BTC below 150d -> cash
+2025-11-08,CASH,0.0,BTC below 150d -> cash
+2025-11-09,CASH,0.0,BTC below 150d -> cash
+2025-11-10,CASH,0.0,BTC below 150d -> cash
+2025-11-11,CASH,0.0,BTC below 150d -> cash
+2025-11-12,CASH,0.0,BTC below 150d -> cash
+2025-11-13,CASH,0.0,BTC below 150d -> cash
+2025-11-14,CASH,0.0,BTC below 150d -> cash
+2025-11-15,CASH,0.0,BTC below 150d -> cash
+2025-11-16,CASH,0.0,BTC below 150d -> cash
+2025-11-17,CASH,0.0,BTC below 150d -> cash
+2025-11-18,CASH,0.0,BTC below 150d -> cash
+2025-11-19,CASH,0.0,BTC below 150d -> cash
+2025-11-20,CASH,0.0,BTC below 150d -> cash
+2025-11-21,CASH,0.0,BTC below 150d -> cash
+2025-11-22,CASH,0.0,BTC below 150d -> cash
+2025-11-23,CASH,0.0,BTC below 150d -> cash
+2025-11-24,CASH,0.0,BTC below 150d -> cash
+2025-11-25,CASH,0.0,BTC below 150d -> cash
+2025-11-26,CASH,0.0,BTC below 150d -> cash
+2025-11-27,CASH,0.0,BTC below 150d -> cash
+2025-11-28,CASH,0.0,BTC below 150d -> cash
+2025-11-29,CASH,0.0,BTC below 150d -> cash
+2025-11-30,CASH,0.0,BTC below 150d -> cash
+2025-12-01,CASH,0.0,BTC below 150d -> cash
+2025-12-02,CASH,0.0,BTC below 150d -> cash
+2025-12-03,CASH,0.0,BTC below 150d -> cash
+2025-12-04,CASH,0.0,BTC below 150d -> cash
+2025-12-05,CASH,0.0,BTC below 150d -> cash
+2025-12-06,CASH,0.0,BTC below 150d -> cash
+2025-12-07,CASH,0.0,BTC below 150d -> cash
+2025-12-08,CASH,0.0,BTC below 150d -> cash
+2025-12-09,CASH,0.0,BTC below 150d -> cash
+2025-12-10,CASH,0.0,BTC below 150d -> cash
+2025-12-11,CASH,0.0,BTC below 150d -> cash
+2025-12-12,CASH,0.0,BTC below 150d -> cash
+2025-12-13,CASH,0.0,BTC below 150d -> cash
+2025-12-14,CASH,0.0,BTC below 150d -> cash
+2025-12-15,CASH,0.0,BTC below 150d -> cash
+2025-12-16,CASH,0.0,BTC below 150d -> cash
+2025-12-17,CASH,0.0,BTC below 150d -> cash
+2025-12-18,CASH,0.0,BTC below 150d -> cash
+2025-12-19,CASH,0.0,BTC below 150d -> cash
+2025-12-20,CASH,0.0,BTC below 150d -> cash
+2025-12-21,CASH,0.0,BTC below 150d -> cash
+2025-12-22,CASH,0.0,BTC below 150d -> cash
+2025-12-23,CASH,0.0,BTC below 150d -> cash
+2025-12-24,CASH,0.0,BTC below 150d -> cash
+2025-12-25,CASH,0.0,BTC below 150d -> cash
+2025-12-26,CASH,0.0,BTC below 150d -> cash
+2025-12-27,CASH,0.0,BTC below 150d -> cash
+2025-12-28,CASH,0.0,BTC below 150d -> cash
+2025-12-29,CASH,0.0,BTC below 150d -> cash
+2025-12-30,CASH,0.0,BTC below 150d -> cash
+2025-12-31,CASH,0.0,BTC below 150d -> cash
+2026-01-01,CASH,0.0,BTC below 150d -> cash
+2026-01-02,CASH,0.0,BTC below 150d -> cash
+2026-01-03,CASH,0.0,BTC below 150d -> cash
+2026-01-04,BCH,0.906,strongest +14% / 21d
+2026-01-05,FIL,0.671,strongest +24% / 21d
+2026-01-06,ATOM,0.945,strongest +27% / 21d
+2026-01-07,ATOM,0.902,strongest +25% / 21d
+2026-01-08,ATOM,0.889,strongest +33% / 21d
+2026-01-09,ATOM,0.9,strongest +32% / 21d
+2026-01-10,ATOM,0.881,strongest +30% / 21d
+2026-01-11,ATOM,0.9,strongest +33% / 21d
+2026-01-12,ATOM,0.909,strongest +28% / 21d
+2026-01-13,ATOM,0.891,strongest +34% / 21d
+2026-01-14,ATOM,0.879,strongest +30% / 21d
+2026-01-15,ATOM,0.883,strongest +27% / 21d
+2026-01-16,FIL,0.661,strongest +24% / 21d
+2026-01-17,ATOM,0.883,strongest +23% / 21d
+2026-01-18,ATOM,0.92,strongest +17% / 21d
+2026-01-19,ATOM,0.9,strongest +25% / 21d
+2026-01-20,CASH,0.0,BTC below 150d -> cash
+2026-01-21,CASH,0.0,BTC below 150d -> cash
+2026-01-22,CASH,0.0,BTC below 150d -> cash
+2026-01-23,CASH,0.0,BTC below 150d -> cash
+2026-01-24,CASH,0.0,BTC below 150d -> cash
+2026-01-25,CASH,0.0,BTC below 150d -> cash
+2026-01-26,CASH,0.0,BTC below 150d -> cash
+2026-01-27,CASH,0.0,BTC below 150d -> cash
+2026-01-28,CASH,0.0,BTC below 150d -> cash
+2026-01-29,CASH,0.0,BTC below 150d -> cash
+2026-01-30,CASH,0.0,BTC below 150d -> cash
+2026-01-31,CASH,0.0,BTC below 150d -> cash
+2026-02-01,CASH,0.0,BTC below 150d -> cash
+2026-02-02,CASH,0.0,BTC below 150d -> cash
+2026-02-03,CASH,0.0,BTC below 150d -> cash
+2026-02-04,CASH,0.0,BTC below 150d -> cash
+2026-02-05,CASH,0.0,BTC below 150d -> cash
+2026-02-06,CASH,0.0,BTC below 150d -> cash
+2026-02-07,CASH,0.0,BTC below 150d -> cash
+2026-02-08,CASH,0.0,BTC below 150d -> cash
+2026-02-09,CASH,0.0,BTC below 150d -> cash
+2026-02-10,CASH,0.0,BTC below 150d -> cash
+2026-02-11,CASH,0.0,BTC below 150d -> cash
+2026-02-12,CASH,0.0,BTC below 150d -> cash
+2026-02-13,CASH,0.0,BTC below 150d -> cash
+2026-02-14,CASH,0.0,BTC below 150d -> cash
+2026-02-15,CASH,0.0,BTC below 150d -> cash
+2026-02-16,CASH,0.0,BTC below 150d -> cash
+2026-02-17,CASH,0.0,BTC below 150d -> cash
+2026-02-18,CASH,0.0,BTC below 150d -> cash
+2026-02-19,CASH,0.0,BTC below 150d -> cash
+2026-02-20,CASH,0.0,BTC below 150d -> cash
+2026-02-21,CASH,0.0,BTC below 150d -> cash
+2026-02-22,CASH,0.0,BTC below 150d -> cash
+2026-02-23,CASH,0.0,BTC below 150d -> cash
+2026-02-24,CASH,0.0,BTC below 150d -> cash
+2026-02-25,CASH,0.0,BTC below 150d -> cash
+2026-02-26,CASH,0.0,BTC below 150d -> cash
+2026-02-27,CASH,0.0,BTC below 150d -> cash
+2026-02-28,CASH,0.0,BTC below 150d -> cash
+2026-03-01,CASH,0.0,BTC below 150d -> cash
+2026-03-02,CASH,0.0,BTC below 150d -> cash
+2026-03-03,CASH,0.0,BTC below 150d -> cash
+2026-03-04,CASH,0.0,BTC below 150d -> cash
+2026-03-05,CASH,0.0,BTC below 150d -> cash
+2026-03-06,CASH,0.0,BTC below 150d -> cash
+2026-03-07,CASH,0.0,BTC below 150d -> cash
+2026-03-08,CASH,0.0,BTC below 150d -> cash
+2026-03-09,CASH,0.0,BTC below 150d -> cash
+2026-03-10,CASH,0.0,BTC below 150d -> cash
+2026-03-11,CASH,0.0,BTC below 150d -> cash
+2026-03-12,CASH,0.0,BTC below 150d -> cash
+2026-03-13,CASH,0.0,BTC below 150d -> cash
+2026-03-14,CASH,0.0,BTC below 150d -> cash
+2026-03-15,CASH,0.0,BTC below 150d -> cash
+2026-03-16,NEAR,0.526,strongest +52% / 21d
+2026-03-17,CASH,0.0,BTC below 150d -> cash
+2026-03-18,CASH,0.0,BTC below 150d -> cash
+2026-03-19,CASH,0.0,BTC below 150d -> cash
+2026-03-20,CASH,0.0,BTC below 150d -> cash
+2026-03-21,CASH,0.0,BTC below 150d -> cash
+2026-03-22,CASH,0.0,BTC below 150d -> cash
+2026-03-23,CASH,0.0,BTC below 150d -> cash
+2026-03-24,CASH,0.0,BTC below 150d -> cash
+2026-03-25,CASH,0.0,BTC below 150d -> cash
+2026-03-26,CASH,0.0,BTC below 150d -> cash
+2026-03-27,CASH,0.0,BTC below 150d -> cash
+2026-03-28,CASH,0.0,BTC below 150d -> cash
+2026-03-29,CASH,0.0,BTC below 150d -> cash
+2026-03-30,CASH,0.0,BTC below 150d -> cash
+2026-03-31,CASH,0.0,BTC below 150d -> cash
+2026-04-01,CASH,0.0,BTC below 150d -> cash
+2026-04-02,CASH,0.0,BTC below 150d -> cash
+2026-04-03,CASH,0.0,BTC below 150d -> cash
+2026-04-04,CASH,0.0,BTC below 150d -> cash
+2026-04-05,TRX,1.0,strongest +7% / 21d
+2026-04-06,TRX,1.0,strongest +7% / 21d
+2026-04-07,TRX,1.0,strongest +3% / 21d
+2026-04-08,TRX,1.0,strongest +4% / 21d
+2026-04-09,TRX,1.0,strongest +6% / 21d
+2026-04-10,ETH,1.0,strongest +5% / 21d
+2026-04-11,ETH,1.0,strongest +10% / 21d
+2026-04-12,ETH,1.0,strongest +7% / 21d
+2026-04-13,ETH,0.981,strongest +10% / 21d
+2026-04-14,ETH,0.894,strongest +8% / 21d
+2026-04-15,NEAR,0.899,strongest +10% / 21d
+2026-04-16,NEAR,1.0,strongest +17% / 21d
+2026-04-17,ETH,0.994,strongest +21% / 21d
+2026-04-18,ETH,1.0,strongest +18% / 21d
+2026-04-19,ETH,1.0,strongest +14% / 21d
+2026-04-20,NEAR,1.0,strongest +17% / 21d
+2026-04-21,NEAR,1.0,strongest +17% / 21d
+2026-04-22,NEAR,1.0,strongest +18% / 21d
+2026-04-23,NEAR,1.0,strongest +21% / 21d
+2026-04-24,ATOM,1.0,strongest +18% / 21d
+2026-04-25,ATOM,1.0,strongest +18% / 21d
+2026-04-26,ATOM,1.0,strongest +18% / 21d
+2026-04-27,ATOM,1.0,strongest +16% / 21d
+2026-04-28,ATOM,1.0,strongest +8% / 21d
+2026-04-29,DOGE,1.0,strongest +13% / 21d
+2026-04-30,DOGE,1.0,strongest +15% / 21d
+2026-05-01,DOGE,1.0,strongest +16% / 21d
+2026-05-02,DOGE,1.0,strongest +17% / 21d
+2026-05-03,DOGE,1.0,strongest +19% / 21d
+2026-05-04,DOGE,1.0,strongest +17% / 21d
+2026-05-05,DOGE,1.0,strongest +24% / 21d
+2026-05-06,FIL,0.956,strongest +21% / 21d
+2026-05-07,FIL,0.758,strongest +10% / 21d
+2026-05-08,FIL,0.781,strongest +31% / 21d
+2026-05-09,FIL,0.637,strongest +27% / 21d
+2026-05-10,FIL,0.611,strongest +26% / 21d
+2026-05-11,FIL,0.6,strongest +22% / 21d
+2026-05-12,FIL,0.599,strongest +18% / 21d
+2026-05-13,DOGE,1.0,strongest +18% / 21d
+2026-05-14,DOGE,1.0,strongest +19% / 21d
+2026-05-15,DOGE,1.0,strongest +15% / 21d
+2026-05-16,DOGE,1.0,strongest +12% / 21d
+2026-05-17,TRX,1.0,strongest +10% / 21d
+2026-05-18,NEAR,0.855,strongest +19% / 21d
+2026-05-19,NEAR,0.826,strongest +19% / 21d
+2026-05-20,NEAR,0.826,strongest +28% / 21d
+2026-05-21,NEAR,0.801,strongest +48% / 21d
+2026-05-22,NEAR,0.695,strongest +63% / 21d
+2026-05-23,NEAR,0.662,strongest +89% / 21d
+2026-05-24,NEAR,0.572,strongest +88% / 21d
+2026-05-25,NEAR,0.567,strongest +119% / 21d
+2026-05-26,NEAR,0.518,strongest +97% / 21d
+2026-05-27,CASH,0.0,BTC below 150d -> cash
+2026-05-28,CASH,0.0,BTC below 150d -> cash
+2026-05-29,CASH,0.0,BTC below 150d -> cash
+2026-05-30,CASH,0.0,BTC below 150d -> cash
+2026-05-31,CASH,0.0,BTC below 150d -> cash
+2026-06-01,CASH,0.0,BTC below 150d -> cash
+2026-06-02,CASH,0.0,BTC below 150d -> cash
+2026-06-03,CASH,0.0,BTC below 150d -> cash

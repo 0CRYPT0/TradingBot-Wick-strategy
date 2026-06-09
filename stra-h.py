@@ -17,8 +17,8 @@ import ccxt
 EXCHANGE = 'binance'           # Exchange name
 SYMBOL = 'BTC/USDT'            # Trading pair (format: BTC/USDT)
 TIMEFRAME = '1h'               # Timeframe: 1m, 5m, 15m, 1h, 4h, 1d
-START_DATE = '2020-01-01'      # YYYY-MM-DD
-END_DATE = '2023-01-31'        # YYYY-MM-DD
+START_DATE = '2023-01-01'      # YYYY-MM-DD
+END_DATE = '2026-01-31'        # YYYY-MM-DD
 USE_FUTURES = True             # True for futures, False for spot
 
 # Strategy Parameters
@@ -30,8 +30,8 @@ USE_COMBINED = True            # True = max(percentage, absolute) | False = abso
 TP_MULTIPLIER = 2              # Take Profit = 2x Stop Loss trade -------------> 5-4
 SL_PERCENTAGE = 0.005          # Stop Loss = 0.5% (0.005 = 0.5%)
 
-RISK_SHORT = 0.02              # Risk 5% per SHORT 
-RISK_LONG = 0.02               # Risk 5% per LONG trade
+RISK_SHORT = 0.1              # Risk 5% per SHORT 
+RISK_LONG = 0.1               # Risk 5% per LONG trade
 
 INITIAL_CAPITAL = 10000        # Starting capital
 

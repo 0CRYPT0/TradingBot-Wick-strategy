@@ -1,265 +1,322 @@
 import pandas as pd
 import numpy as np
-from datetime import datetime
-import sys
 
-def calculate_drawdown(equity_curve):
-    """Calculate drawdown from equity curve"""
+
+# ─────────────────────────────────────────────
+#  Helpers
+# ─────────────────────────────────────────────
+
+def normalize_result(pnl: float) -> str:
+    """
+    FIX BUG 2: original code only recognised 'WIN' / 'LOSS' strings,
+    so every 'TIMEOUT' trade was invisible in all stats.
+    We derive outcome purely from pnl sign so TIMEOUT, WIN, LOSS all
+    contribute correctly.
+    """
+    if pnl > 0:
+        return "WIN"
+    elif pnl < 0:
+        return "LOSS"
+    return "BREAKEVEN"
+
+
+def calculate_drawdown(equity_curve: np.ndarray) -> np.ndarray:
+    """Peak-to-trough drawdown as a percentage of the running peak."""
     running_max = np.maximum.accumulate(equity_curve)
     drawdown = (equity_curve - running_max) / running_max * 100
     return drawdown
 
-def analyze_trades_with_monthly_dd_limit(csv_file, max_monthly_dd_percent=10, initial_capital=10000):
+
+def sharpe_ratio(returns: pd.Series, periods_per_year: int = 12) -> float:
+    """Annualised Sharpe (assumes monthly return series)."""
+    if returns.std() == 0:
+        return float("inf")
+    return (returns.mean() / returns.std()) * np.sqrt(periods_per_year)
+
+
+# ─────────────────────────────────────────────
+#  Core analyser
+# ─────────────────────────────────────────────
+
+def analyze_trades(
+    csv_file: str,
+    max_monthly_dd_percent: float = 4.0,
+    initial_capital: float = 10_000.0,
+    dd_basis: str = "peak",          # "peak" or "month_start"
+) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
     """
-    Analyze trading data with monthly drawdown limits
-    
-    Parameters:
-    - csv_file: path to CSV file
-    - max_monthly_dd_percent: maximum allowed drawdown per month (%)
-    - initial_capital: starting capital
+    Parameters
+    ----------
+    csv_file             : path to the raw trades CSV
+    max_monthly_dd_percent: halt trading for the rest of the month once
+                            drawdown from the chosen basis exceeds this %
+    initial_capital      : account starting balance
+    dd_basis             : how monthly DD is measured
+                           "peak"        – from the highest intra-month equity
+                                           (original behaviour, but now fixed
+                                            so the breaching trade is skipped,
+                                            not executed)
+                           "month_start" – from equity at the start of the month
+                                           (FIX BUG 3: prevents a lucky intra-
+                                            month spike from tightening the DD
+                                            limit beyond the stated threshold)
     """
-    
-    # Read the CSV file
+
     df = pd.read_csv(csv_file)
-    
-    # Convert time columns to datetime
-    df['entry_time'] = pd.to_datetime(df['entry_time'])
-    df['exit_time'] = pd.to_datetime(df['exit_time'])
-    
-    # Extract month-year for grouping
-    df['month'] = df['exit_time'].dt.to_period('M')
-    
-    # Initialize tracking variables
-    results = []
-    monthly_stats = []
-    
-    current_capital = initial_capital
-    monthly_start_capital = initial_capital
-    monthly_peak_capital = initial_capital
-    current_month = None
-    monthly_stopped = False
-    monthly_trades = []
-    
+    df["entry_time"] = pd.to_datetime(df["entry_time"])
+    df["exit_time"]  = pd.to_datetime(df["exit_time"])
+    df["month"]      = df["exit_time"].dt.to_period("M")
+
+    results        = []
+    monthly_stats  = []
+
+    current_capital      = initial_capital
+    monthly_start_cap    = initial_capital
+    monthly_peak_cap     = initial_capital
+    current_month        = None
+    monthly_stopped      = False
+    monthly_trades: list = []   # executed trades only – fixes Bug 4
+
     overall_peak = initial_capital
-    
-    for idx, trade in df.iterrows():
-        trade_month = trade['month']
-        
-        # Check if we're in a new month
+
+    def _flush_month():
+        """Save statistics for the month that just ended."""
+        if not monthly_trades:
+            return
+        m_df = pd.DataFrame(monthly_trades)
+        monthly_stats.append({
+            "month":            current_month,
+            "starting_capital": monthly_start_cap,
+            "ending_capital":   current_capital,
+            "pnl":              current_capital - monthly_start_cap,
+            "return_pct":       (current_capital - monthly_start_cap)
+                                / monthly_start_cap * 100,
+            "max_dd_pct":       m_df["monthly_dd_pct"].min(),
+            "trades_taken":     len(monthly_trades),              # executed only
+            "wins":             (m_df["norm_result"] == "WIN").sum(),
+            "losses":           (m_df["norm_result"] == "LOSS").sum(),
+            "stopped":          monthly_stopped,
+        })
+
+    for _, trade in df.iterrows():
+        trade_month = trade["month"]
+
+        # ── New month ────────────────────────────────────────────────────
         if current_month != trade_month:
-            # Save previous month stats if exists
-            if current_month is not None and monthly_trades:
-                month_df = pd.DataFrame(monthly_trades)
-                monthly_stats.append({
-                    'month': current_month,
-                    'starting_capital': monthly_start_capital,
-                    'ending_capital': current_capital,
-                    'pnl': current_capital - monthly_start_capital,
-                    'return_pct': ((current_capital - monthly_start_capital) / monthly_start_capital) * 100,
-                    'max_dd_pct': month_df['monthly_dd_pct'].min(),
-                    'trades_taken': len(monthly_trades),
-                    'wins': sum(1 for t in monthly_trades if t['result'] == 'WIN'),
-                    'losses': sum(1 for t in monthly_trades if t['result'] == 'LOSS'),
-                    'stopped': any(t['monthly_stopped'] for t in monthly_trades)
-                })
-            
-            # Reset for new month
-            current_month = trade_month
-            monthly_start_capital = current_capital
-            monthly_peak_capital = current_capital
-            monthly_stopped = False
-            monthly_trades = []
-        
-        # Skip trade if monthly DD limit was hit earlier in the month
-        if monthly_stopped:
+            _flush_month()
+
+            current_month     = trade_month
+            monthly_start_cap = current_capital
+            monthly_peak_cap  = current_capital
+            monthly_stopped   = False
+            monthly_trades    = []
+
+        # ── FIX BUG 1: evaluate DD limit BEFORE executing the trade ─────
+        #    Choose the DD reference point
+        if dd_basis == "month_start":
+            dd_reference = monthly_start_cap
+        else:
+            dd_reference = monthly_peak_cap
+
+        prospective_dd = (current_capital - dd_reference) / dd_reference * 100
+
+        if monthly_stopped or prospective_dd <= -max_monthly_dd_percent:
+            monthly_stopped = True
             results.append({
                 **trade.to_dict(),
-                'capital_before': current_capital,
-                'capital_after': current_capital,
-                'trade_taken': False,
-                'cumulative_capital': current_capital,
-                'monthly_dd_pct': ((current_capital - monthly_peak_capital) / monthly_peak_capital) * 100,
-                'monthly_stopped': True,
-                'stop_reason': 'Monthly DD limit reached'
+                "norm_result":       normalize_result(trade["pnl"]),
+                "capital_before":    current_capital,
+                "capital_after":     current_capital,
+                "trade_taken":       False,
+                "cumulative_capital": current_capital,
+                "monthly_dd_pct":    prospective_dd,
+                "monthly_stopped":   True,
+                "stop_reason":       "Monthly DD limit reached",
             })
             continue
-        
-        # Execute the trade
-        capital_before = current_capital
-        current_capital += trade['pnl']
-        
-        # Update monthly peak
-        if current_capital > monthly_peak_capital:
-            monthly_peak_capital = current_capital
-        
-        # Calculate monthly drawdown
-        monthly_dd_pct = ((current_capital - monthly_peak_capital) / monthly_peak_capital) * 100
-        
-        # Check if monthly DD limit is exceeded
+
+        # ── Execute the trade ────────────────────────────────────────────
+        capital_before   = current_capital
+        current_capital += trade["pnl"]
+        norm_result      = normalize_result(trade["pnl"])
+
+        # Update monthly peak (only matters when dd_basis == "peak")
+        if current_capital > monthly_peak_cap:
+            monthly_peak_cap = current_capital
+
+        # Recalculate DD after execution
+        if dd_basis == "month_start":
+            monthly_dd_pct = (current_capital - monthly_start_cap) / monthly_start_cap * 100
+        else:
+            monthly_dd_pct = (current_capital - monthly_peak_cap) / monthly_peak_cap * 100
+
+        # Check whether this trade itself breached the limit
+        # (so future trades in the same month are skipped)
         if monthly_dd_pct <= -max_monthly_dd_percent:
             monthly_stopped = True
-            stop_reason = f'Monthly DD limit hit: {monthly_dd_pct:.2f}%'
+            stop_reason     = f"Monthly DD limit hit: {monthly_dd_pct:.2f}%"
         else:
             stop_reason = None
-        
+
         # Update overall peak
         if current_capital > overall_peak:
             overall_peak = current_capital
-        
-        trade_result = {
+
+        record = {
             **trade.to_dict(),
-            'capital_before': capital_before,
-            'capital_after': current_capital,
-            'trade_taken': True,
-            'cumulative_capital': current_capital,
-            'monthly_dd_pct': monthly_dd_pct,
-            'monthly_stopped': monthly_stopped,
-            'stop_reason': stop_reason
+            "norm_result":        norm_result,
+            "capital_before":     capital_before,
+            "capital_after":      current_capital,
+            "trade_taken":        True,
+            "cumulative_capital": current_capital,
+            "monthly_dd_pct":     monthly_dd_pct,
+            "monthly_stopped":    monthly_stopped,
+            "stop_reason":        stop_reason,
         }
-        
-        results.append(trade_result)
-        monthly_trades.append(trade_result)
-    
-    # Save last month stats
-    if monthly_trades:
-        month_df = pd.DataFrame(monthly_trades)
-        monthly_stats.append({
-            'month': current_month,
-            'starting_capital': monthly_start_capital,
-            'ending_capital': current_capital,
-            'pnl': current_capital - monthly_start_capital,
-            'return_pct': ((current_capital - monthly_start_capital) / monthly_start_capital) * 100,
-            'max_dd_pct': month_df['monthly_dd_pct'].min(),
-            'trades_taken': len(monthly_trades),
-            'wins': sum(1 for t in monthly_trades if t['result'] == 'WIN'),
-            'losses': sum(1 for t in monthly_trades if t['result'] == 'LOSS'),
-            'stopped': any(t['monthly_stopped'] for t in monthly_trades)
-        })
-    
-    # Convert to DataFrames
-    results_df = pd.DataFrame(results)
+        results.append(record)
+        monthly_trades.append(record)   # executed trades only
+
+    # Flush the final month
+    _flush_month()
+
+    results_df       = pd.DataFrame(results)
     monthly_stats_df = pd.DataFrame(monthly_stats)
-    
-    # Calculate overall statistics
-    trades_taken = results_df[results_df['trade_taken'] == True]
-    
-    if len(trades_taken) > 0:
-        total_trades = len(trades_taken)
-        winning_trades = len(trades_taken[trades_taken['result'] == 'WIN'])
-        losing_trades = len(trades_taken[trades_taken['result'] == 'LOSS'])
-        win_rate = (winning_trades / total_trades) * 100 if total_trades > 0 else 0
-        
-        total_wins = trades_taken[trades_taken['result'] == 'WIN']['pnl'].sum()
-        total_losses = abs(trades_taken[trades_taken['result'] == 'LOSS']['pnl'].sum())
-        avg_win = trades_taken[trades_taken['result'] == 'WIN']['pnl'].mean() if winning_trades > 0 else 0
-        avg_loss = abs(trades_taken[trades_taken['result'] == 'LOSS']['pnl'].mean()) if losing_trades > 0 else 0
-        
-        profit_factor = total_wins / total_losses if total_losses > 0 else float('inf')
-        
-        # Calculate drawdown
-        equity_curve = trades_taken['cumulative_capital'].values
-        drawdown = calculate_drawdown(equity_curve)
-        max_dd = drawdown.min()
-        
-        # Calculate overall return
-        total_return = ((current_capital - initial_capital) / initial_capital) * 100
-        
-        # Expectancy
-        expectancy = (win_rate/100 * avg_win) - ((100-win_rate)/100 * avg_loss)
-        
-        overall_stats = {
-            'Initial Capital': initial_capital,
-            'Final Capital': current_capital,
-            'Total PnL': current_capital - initial_capital,
-            'Total Return (%)': total_return,
-            'Total Trades': total_trades,
-            'Trades Taken': len(trades_taken),
-            'Trades Skipped': len(results_df[results_df['trade_taken'] == False]),
-            'Winning Trades': winning_trades,
-            'Losing Trades': losing_trades,
-            'Win Rate (%)': win_rate,
-            'Profit Factor': profit_factor,
-            'Avg Win': avg_win,
-            'Avg Loss': avg_loss,
-            'Risk/Reward Ratio': avg_win / avg_loss if avg_loss > 0 else float('inf'),
-            'Expectancy': expectancy,
-            'Max Drawdown (%)': max_dd,
-            'Monthly DD Limit (%)': max_monthly_dd_percent,
-            'Months with Stops': monthly_stats_df['stopped'].sum()
-        }
-    else:
-        overall_stats = {'Error': 'No trades were taken'}
-    
+
+    # ── Overall statistics ───────────────────────────────────────────────
+    taken = results_df[results_df["trade_taken"]].copy()
+
+    if taken.empty:
+        return results_df, monthly_stats_df, {"Error": "No trades were taken"}
+
+    wins   = taken[taken["norm_result"] == "WIN"]
+    losses = taken[taken["norm_result"] == "LOSS"]
+
+    total_trades   = len(taken)
+    n_wins         = len(wins)
+    n_losses       = len(losses)
+    win_rate       = n_wins / total_trades * 100
+
+    total_win_pnl  = wins["pnl"].sum()
+    total_loss_pnl = losses["pnl"].abs().sum()
+    avg_win        = wins["pnl"].mean()        if n_wins    > 0 else 0.0
+    avg_loss       = losses["pnl"].abs().mean() if n_losses > 0 else 0.0
+
+    profit_factor  = total_win_pnl / total_loss_pnl if total_loss_pnl > 0 else float("inf")
+    rr_ratio       = avg_win / avg_loss              if avg_loss       > 0 else float("inf")
+    expectancy     = (win_rate / 100 * avg_win) - ((1 - win_rate / 100) * avg_loss)
+
+    equity_curve   = taken["cumulative_capital"].values
+    drawdown       = calculate_drawdown(equity_curve)
+    max_dd         = drawdown.min()
+    total_return   = (current_capital - initial_capital) / initial_capital * 100
+
+    # Monthly Sharpe
+    monthly_returns = monthly_stats_df["return_pct"] / 100
+    sharpe          = sharpe_ratio(monthly_returns)
+
+    overall_stats = {
+        "Initial Capital":        initial_capital,
+        "Final Capital":          current_capital,
+        "Total PnL":              current_capital - initial_capital,
+        "Total Return (%)":       total_return,
+        "Total Trades":           len(results_df),
+        "Trades Taken":           total_trades,
+        "Trades Skipped":         len(results_df) - total_trades,
+        "Winning Trades":         n_wins,
+        "Losing Trades":          n_losses,
+        "Breakeven Trades":       total_trades - n_wins - n_losses,
+        "Win Rate (%)":           win_rate,
+        "Profit Factor":          profit_factor,
+        "Avg Win":                avg_win,
+        "Avg Loss":               avg_loss,
+        "Risk/Reward Ratio":      rr_ratio,
+        "Expectancy":             expectancy,
+        "Max Drawdown (%)":       max_dd,
+        "Sharpe Ratio (monthly)": sharpe,
+        "Monthly DD Limit (%)":   max_monthly_dd_percent,
+        "DD Basis":               dd_basis,
+        "Months Stopped":         int(monthly_stats_df["stopped"].sum()),
+        "Total Months":           len(monthly_stats_df),
+    }
+
     return results_df, monthly_stats_df, overall_stats
 
 
-def print_statistics(overall_stats, monthly_stats_df):
-    """Print formatted statistics"""
-    print("\n" + "="*80)
+# ─────────────────────────────────────────────
+#  Pretty-print
+# ─────────────────────────────────────────────
+
+def print_statistics(overall_stats: dict, monthly_stats_df: pd.DataFrame) -> None:
+    W = 85
+
+    print("\n" + "=" * W)
     print("OVERALL TRADING STATISTICS")
-    print("="*80)
-    
+    print("=" * W)
     for key, value in overall_stats.items():
         if isinstance(value, float):
-            if 'Rate' in key or 'Return' in key or 'Drawdown' in key:
-                print(f"{key:.<40} {value:>15.2f}%")
+            if any(kw in key for kw in ("Rate", "Return", "Drawdown", "Sharpe", "Ratio", "Expectancy")):
+                print(f"  {key:<42} {value:>12.4f}")
             else:
-                print(f"{key:.<40} {value:>15.2f}")
+                print(f"  {key:<42} {value:>12.2f}")
         else:
-            print(f"{key:.<40} {value:>15}")
-    
-    print("\n" + "="*80)
+            print(f"  {key:<42} {str(value):>12}")
+
+    print("\n" + "=" * W)
     print("MONTHLY BREAKDOWN")
-    print("="*80)
-    
-    print(f"\n{'Month':<15} {'Start $':<12} {'End $':<12} {'PnL':<12} {'Return %':<10} "
-          f"{'Max DD %':<10} {'Trades':<8} {'W/L':<8} {'Stopped':<10}")
-    print("-" * 110)
-    
-    for _, month in monthly_stats_df.iterrows():
-        stopped_str = "YES" if month['stopped'] else "NO"
-        wl_ratio = f"{month['wins']}/{month['losses']}"
-        
-        print(f"{str(month['month']):<15} "
-              f"{month['starting_capital']:<12.2f} "
-              f"{month['ending_capital']:<12.2f} "
-              f"{month['pnl']:<12.2f} "
-              f"{month['return_pct']:<10.2f} "
-              f"{month['max_dd_pct']:<10.2f} "
-              f"{month['trades_taken']:<8} "
-              f"{wl_ratio:<8} "
-              f"{stopped_str:<10}")
-    
-    print("="*80 + "\n")
+    print("=" * W)
 
-
-def main():
-    # Configuration
-    CSV_FILE = 'trades_result.csv'  # Change this to your CSV file path
-    MAX_MONTHLY_DD = 100  # Maximum monthly drawdown percentage
-    INITIAL_CAPITAL = 1000  # Starting capital
-    
-    print(f"\nAnalyzing trades with {MAX_MONTHLY_DD}% monthly drawdown limit...")
-    print(f"Initial Capital: ${INITIAL_CAPITAL:,.2f}\n")
-    
-    # Run analysis
-    results_df, monthly_stats_df, overall_stats = analyze_trades_with_monthly_dd_limit(
-        CSV_FILE, 
-        max_monthly_dd_percent=MAX_MONTHLY_DD,
-        initial_capital=INITIAL_CAPITAL
+    hdr = (
+        f"  {'Month':<10} {'Start':>10} {'End':>10} {'PnL':>10} "
+        f"{'Ret %':>7} {'MaxDD %':>8} {'Trades':>7} {'W/L':>6} {'Stopped':>8}"
     )
-    
-    # Print statistics
+    print(hdr)
+    print("  " + "-" * (W - 2))
+
+    for _, row in monthly_stats_df.iterrows():
+        print(
+            f"  {str(row['month']):<10}"
+            f"  {row['starting_capital']:>9.0f}"
+            f"  {row['ending_capital']:>9.0f}"
+            f"  {row['pnl']:>+9.0f}"
+            f"  {row['return_pct']:>6.1f}%"
+            f"  {row['max_dd_pct']:>7.2f}%"
+            f"  {int(row['trades_taken']):>6}"
+            f"  {int(row['wins'])}/{int(row['losses'])}"
+            f"  {'YES' if row['stopped'] else 'no':>8}"
+        )
+
+    print("=" * W + "\n")
+
+
+# ─────────────────────────────────────────────
+#  Entry point
+# ─────────────────────────────────────────────
+
+def main() -> None:
+    CSV_FILE          = "trades_result.csv"
+    MAX_MONTHLY_DD    = 40000.0        # percent
+    INITIAL_CAPITAL   = 10000.0
+    DD_BASIS          = "peak"     # "peak" or "month_start"
+
+    print(f"\nAnalysing trades — {MAX_MONTHLY_DD}% monthly DD limit ({DD_BASIS} basis)")
+    print(f"Initial capital: ${INITIAL_CAPITAL:,.2f}\n")
+
+    results_df, monthly_stats_df, overall_stats = analyze_trades(
+        CSV_FILE,
+        max_monthly_dd_percent=MAX_MONTHLY_DD,
+        initial_capital=INITIAL_CAPITAL,
+        dd_basis=DD_BASIS,
+    )
+
     print_statistics(overall_stats, monthly_stats_df)
-    
-    # Save detailed results
-    results_df.to_csv('detailed_results.csv', index=False)
-    monthly_stats_df.to_csv('monthly_statistics.csv', index=False)
-    
-    print("Detailed results saved to:")
-    print("  - detailed_results.csv (all trades with execution details)")
-    print("  - monthly_statistics.csv (monthly summary)")
-    
+
+    results_df.to_csv("detailed_results.csv", index=False)
+    monthly_stats_df.to_csv("monthly_statistics.csv", index=False)
+
+    print("Saved:")
+    print("  detailed_results.csv   — every trade with execution details")
+    print("  monthly_statistics.csv — monthly summary\n")
+
 
 if __name__ == "__main__":
     main()

@@ -40,7 +40,13 @@ TELEGRAM_BOT_TOKEN = '8491031122:AAFQcwpjmc9i5FpsGuGQ2HRDul4N6MQNCFg'  # Get fro
 TELEGRAM_CHAT_ID = '7333141722'      # Your chat ID
 
 # Signal Timing
-SIGNAL_MINUTES_BEFORE_CLOSE = 1  # Send signal 1 min before candle close
+SIGNAL_MINUTES_BEFORE_CLOSE = 0  # Send signal 1 min before candle close
+
+# Cooldown
+COOLDOWN_CANDLES = 48  # Skip this many candles after a signal (same as backtest)
+
+# Backtest
+BACKTEST_START_DATE = '2023-01-01'  # Run backtest from this date before going live
 
 # ============================================================================
 # 📱 TELEGRAM FUNCTIONS
@@ -179,16 +185,17 @@ def calculate_levels(candle, signal_type):
 # ============================================================================
 
 class LiveCandleMonitor:
-    def __init__(self):
+    def __init__(self, last_signal_time=None):
         # Initialize exchange
         exchange_class = getattr(ccxt, EXCHANGE)
         self.exchange = exchange_class({'enableRateLimit': True})
-        
+
         if USE_FUTURES:
             self.exchange.options['defaultType'] = 'future'
-        
+
         self.last_candle_time = None
         self.signal_sent_for_current_candle = False
+        self.last_signal_time = last_signal_time  # Carry over cooldown state from backtest
         
         # Get timeframe in minutes
         self.timeframe_minutes = self.exchange.parse_timeframe(TIMEFRAME) // 60
@@ -298,7 +305,17 @@ class LiveCandleMonitor:
                       f"Day: {candle['timestamp'].strftime('%A')})")
                 self.signal_sent_for_current_candle = True
                 return
-            
+
+            # Check cooldown (48 candles since last signal)
+            if self.last_signal_time is not None:
+                cooldown_seconds = COOLDOWN_CANDLES * self.timeframe_minutes * 60
+                elapsed = (candle['timestamp'] - self.last_signal_time).total_seconds()
+                if elapsed < cooldown_seconds:
+                    remaining_candles = int((cooldown_seconds - elapsed) / (self.timeframe_minutes * 60))
+                    print(f"\n⏳ Cooldown active — {remaining_candles} candles remaining")
+                    self.signal_sent_for_current_candle = True
+                    return
+
             # Check for ghost wick
             signal = check_signal(candle)
             
@@ -337,7 +354,8 @@ class LiveCandleMonitor:
                 
                 # Save to log
                 self.save_signal_log(signal_data)
-                
+
+                self.last_signal_time = candle['timestamp']  # Start cooldown
                 self.signal_sent_for_current_candle = True
     
     def save_signal_log(self, signal_data):
@@ -393,111 +411,176 @@ class LiveCandleMonitor:
                 time.sleep(10)
 
 # ============================================================================
-# 📊 PRE-LIVE VERIFICATION BACKTEST
+# 📊 FULL BACKTEST (runs before going live)
 # ============================================================================
 
-def run_verification_backtest(days=7):
-    """Run quick backtest on recent data to verify strategy works"""
+def run_full_backtest(start_date):
+    """
+    Run backtest from start_date to now with the same cooldown logic as live.
+    Returns last_signal_time so the live bot inherits the correct cooldown state.
+    """
     print("\n" + "="*80)
-    print("🔍 RUNNING VERIFICATION BACKTEST")
+    print("📊 RUNNING FULL BACKTEST")
     print("="*80)
-    print(f"📅 Testing last {days} days to verify strategy...")
-    
+
     try:
-        # Initialize exchange
         exchange_class = getattr(ccxt, EXCHANGE)
         exchange = exchange_class({'enableRateLimit': True})
-        
         if USE_FUTURES:
             exchange.options['defaultType'] = 'future'
-        
-        # Calculate date range
+
         end_date = datetime.now()
-        start_date = end_date - timedelta(days=days)
-        
-        # Fetch historical data
-        print(f"\n📥 Fetching data from {start_date.strftime('%Y-%m-%d')} to {end_date.strftime('%Y-%m-%d')}...")
-        
-        start_ts = int(start_date.timestamp() * 1000)
-        timeframe_ms = exchange.parse_timeframe(TIMEFRAME) * 1000
-        
+        start_ts = int(datetime.strptime(start_date, '%Y-%m-%d').timestamp() * 1000)
+        end_ts   = int(end_date.timestamp() * 1000)
+        tf_seconds = exchange.parse_timeframe(TIMEFRAME)
+        timeframe_ms = tf_seconds * 1000
+
+        print(f"\n📥 Fetching {SYMBOL} {TIMEFRAME} | {start_date} → {end_date.strftime('%Y-%m-%d')}...")
+
         all_candles = []
         current_ts = start_ts
-        
-        while current_ts < int(end_date.timestamp() * 1000):
-            candles = exchange.fetch_ohlcv(SYMBOL, TIMEFRAME, since=current_ts, limit=1000)
-            if not candles:
+        while current_ts < end_ts:
+            try:
+                candles = exchange.fetch_ohlcv(SYMBOL, TIMEFRAME, since=current_ts, limit=1000)
+                if not candles:
+                    break
+                all_candles.extend(candles)
+                current_ts = candles[-1][0] + timeframe_ms
+                progress = min((current_ts - start_ts) / (end_ts - start_ts) * 100, 100)
+                print(f"\r   Progress: {progress:.0f}%... ", end='', flush=True)
+                if candles[-1][0] >= end_ts:
+                    break
+            except Exception as e:
+                print(f"\n⚠️ Batch error: {e}")
                 break
-            all_candles.extend(candles)
-            current_ts = candles[-1][0] + timeframe_ms
-            if candles[-1][0] >= int(end_date.timestamp() * 1000):
-                break
-        
+
+        print("Done!")
+
         if not all_candles:
             print("❌ No data received!")
-            return False
-        
-        # Convert to DataFrame
+            return None
+
+        # Build DataFrame with lowercase columns — matches detect_ghost_wick / check_signal
         df = pd.DataFrame(all_candles, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume'])
         df['timestamp'] = pd.to_datetime(df['timestamp'], unit='ms')
-        
-        print(f"✅ Loaded {len(df)} candles")
-        
-        # Simulate signal detection
-        signals = []
-        for idx in range(len(df)):
-            candle = df.iloc[idx]
-            
-            # Check time filter
+        df = df.drop_duplicates(subset=['timestamp']).sort_values('timestamp').reset_index(drop=True)
+        df = df[df['timestamp'] <= end_date].reset_index(drop=True)
+
+        print(f"✅ {len(df):,} candles  ({df['timestamp'].min().strftime('%Y-%m-%d')} → {df['timestamp'].max().strftime('%Y-%m-%d')})")
+
+        # ── Simulate with same cooldown as live ──────────────────────────────
+        trades = []
+        last_signal_idx = -COOLDOWN_CANDLES  # allow signals from candle 0
+
+        for i in range(20, len(df) - 1):
+            if i - last_signal_idx < COOLDOWN_CANDLES:
+                continue
+
+            candle = df.iloc[i]
+
             if not is_time_allowed(candle['timestamp']):
                 continue
-            
-            # Check for ghost wick
+
             signal = check_signal(candle)
-            
-            if signal:
-                # Calculate levels with INVERSE logic
-                levels = calculate_levels(candle, signal['type'])
-                direction = levels['direction']
-                
-                signals.append({
-                    'timestamp': candle['timestamp'],
-                    'direction': direction,
-                    'entry': levels['entry'],
-                    'tp': levels['tp'],
-                    'sl': levels['sl']
-                })
-        
-        # Display results
+            if not signal:
+                continue
+
+            levels = calculate_levels(candle, signal['type'])
+            entry     = levels['entry']
+            tp        = levels['tp']
+            sl        = levels['sl']
+            direction = levels['direction']
+
+            # Scan forward up to COOLDOWN_CANDLES bars for TP / SL hit
+            result      = 'TIMEOUT'
+            exit_price  = df.iloc[min(i + COOLDOWN_CANDLES - 1, len(df) - 1)]['close']
+            exit_time   = df.iloc[min(i + COOLDOWN_CANDLES - 1, len(df) - 1)]['timestamp']
+
+            for j in range(i + 1, min(i + COOLDOWN_CANDLES + 1, len(df))):
+                future = df.iloc[j]
+                if direction == 'LONG':
+                    if future['low'] <= sl:
+                        result, exit_price, exit_time = 'LOSS', sl, future['timestamp']
+                        break
+                    if future['high'] >= tp:
+                        result, exit_price, exit_time = 'WIN', tp, future['timestamp']
+                        break
+                else:  # SHORT
+                    if future['high'] >= sl:
+                        result, exit_price, exit_time = 'LOSS', sl, future['timestamp']
+                        break
+                    if future['low'] <= tp:
+                        result, exit_price, exit_time = 'WIN', tp, future['timestamp']
+                        break
+
+            trades.append({
+                'timestamp': candle['timestamp'],
+                'exit_time': exit_time,
+                'direction': direction,
+                'entry':     entry,
+                'tp':        tp,
+                'sl':        sl,
+                'exit':      exit_price,
+                'result':    result,
+            })
+            last_signal_idx = i
+
+        # ── Print results ────────────────────────────────────────────────────
         print("\n" + "="*80)
-        print("📊 VERIFICATION RESULTS")
+        print("📊 BACKTEST RESULTS")
         print("="*80)
-        print(f"\n📅 Period: {start_date.strftime('%Y-%m-%d')} to {end_date.strftime('%Y-%m-%d')}")
-        print(f"📈 Candles analyzed: {len(df)}")
-        print(f"🎯 Signals detected: {len(signals)}")
-        print(f"📊 Average signals per day: {len(signals) / days:.1f}")
-        
-        if signals:
-            print(f"\n📋 Last {min(5, len(signals))} Signals:")
-            print("-"*80)
-            for sig in signals[-5:]:
-                emoji = "🟢" if sig['direction'] == "LONG" else "🔴"
-                print(f"{emoji} {sig['timestamp'].strftime('%Y-%m-%d %H:%M')} | {sig['direction']:>5} | "
-                      f"Entry: ${sig['entry']:>10,.2f} | TP: ${sig['tp']:>10,.2f} | SL: ${sig['sl']:>10,.2f}")
-            print("-"*80)
+
+        total_days = (end_date - datetime.strptime(start_date, '%Y-%m-%d')).days
+
+        if not trades:
+            print("\n⚠️ No signals found. Try adjusting GHOST_RATIO or MIN_WICK_PERCENTAGE.")
+            return None
+
+        wins     = [t for t in trades if t['result'] == 'WIN']
+        losses   = [t for t in trades if t['result'] == 'LOSS']
+        timeouts = [t for t in trades if t['result'] == 'TIMEOUT']
+        win_rate = len(wins) / len(trades) * 100
+
+        print(f"\n📅 Period  : {start_date} → {end_date.strftime('%Y-%m-%d')} ({total_days} days)")
+        print(f"📈 Candles : {len(df):,}")
+        print(f"\n🎯 Trades  : {len(trades)}")
+        print(f"   ✅ Wins     : {len(wins)}  ({win_rate:.1f}%)")
+        print(f"   ❌ Losses   : {len(losses)}")
+        print(f"   ⏱  Timeouts : {len(timeouts)}")
+        print(f"   📊 Avg/month: {len(trades) / max(total_days / 30, 1):.1f}")
+
+        print(f"\n📋 Last 10 Trades:")
+        print("-"*80)
+        for t in trades[-10:]:
+            r_emoji  = "✅" if t['result'] == 'WIN' else ("❌" if t['result'] == 'LOSS' else "⏱ ")
+            d_emoji  = "🟢" if t['direction'] == 'LONG' else "🔴"
+            print(f"{r_emoji} {d_emoji} {t['timestamp'].strftime('%Y-%m-%d %H:%M')} | {t['direction']:>5} | "
+                  f"Entry: ${t['entry']:>10,.2f} | TP: ${t['tp']:>10,.2f} | SL: ${t['sl']:>10,.2f} → {t['result']}")
+        print("-"*80)
+
+        # Cooldown hand-off info
+        last_signal_time = trades[-1]['timestamp']
+        cooldown_end     = last_signal_time + timedelta(seconds=COOLDOWN_CANDLES * tf_seconds)
+        now              = datetime.now()
+
+        if now < cooldown_end:
+            remaining   = cooldown_end - now
+            rem_h       = int(remaining.total_seconds() // 3600)
+            rem_m       = int((remaining.total_seconds() % 3600) // 60)
+            print(f"\n⏳ Last signal: {last_signal_time.strftime('%Y-%m-%d %H:%M')} — "
+                  f"cooldown active ({rem_h}h {rem_m}m remaining, live bot will wait)")
         else:
-            print("\n⚠️ No signals detected in this period")
-            print("💡 This could be normal - Ghost Wick patterns are rare")
-            print("💡 Try adjusting GHOST_RATIO or MIN_WICK_PERCENTAGE if needed")
-        
-        print("\n✅ Strategy verification complete!")
+            print(f"\n✅ Last signal: {last_signal_time.strftime('%Y-%m-%d %H:%M')} — "
+                  f"cooldown expired, live bot is ready to trade immediately")
+
         print("="*80)
-        
-        return True
-        
+        return last_signal_time
+
     except Exception as e:
-        print(f"\n❌ Verification failed: {e}")
-        return False
+        print(f"\n❌ Backtest failed: {e}")
+        import traceback
+        traceback.print_exc()
+        return None
 
 # ============================================================================
 # 🚀 MAIN
@@ -517,22 +600,23 @@ if __name__ == "__main__":
         if response.lower() != 'y':
             sys.exit()
     
-    # Run verification backtest first
-    print("\n🔍 Before going live, let's verify the strategy works correctly...")
-    
-    verification_success = run_verification_backtest(days=7)
-    
-    if not verification_success:
-        print("\n❌ Verification failed. Please check your configuration.")
-        sys.exit()
-    
-    # Ask for confirmation to start live
+    # Run full backtest from BACKTEST_START_DATE to now
+    last_signal_time = run_full_backtest(BACKTEST_START_DATE)
+
+    if last_signal_time is None:
+        print("\n⚠️ Backtest found no signals — live bot will start with no cooldown state.")
+        response = input("Continue anyway? (y/n): ")
+        if response.lower() != 'y':
+            print("\n🛑 Cancelled by user")
+            sys.exit()
+
+    # Ask for confirmation before going live
     print("\n" + "="*80)
-    response = input("\n✅ Verification complete! Start live monitoring? (y/n): ")
+    response = input("\n✅ Backtest complete! Start live monitoring? (y/n): ")
     if response.lower() != 'y':
         print("\n🛑 Cancelled by user")
         sys.exit()
-    
-    # Start the bot
-    monitor = LiveCandleMonitor()
+
+    # Start live bot — cooldown state carried over from backtest
+    monitor = LiveCandleMonitor(last_signal_time=last_signal_time)
     monitor.run()
